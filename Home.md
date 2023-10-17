@@ -8,9 +8,13 @@ Welcome to the official documentation for EZCode, a powerful programming languag
 
 EZCode's supported file extensions are _.ezcode_ and _.ezproj_. The _ezcode_ extension should have EZCode in it with it's specific syntax. The _ezproj_ has the EZProject Syntax that acts as the entry part for the program.
 
+### Syntax
+
+EZCode has simple syntax designed to make coding easy. There are two sets of syntax, the main one being [EZCode](Docs#ezcode). The second syntax is [EZProj](Docs#ezproj). 
+
 ### Programs
 
-There are many programs that make up EZCode. To make it simple and prevent any errors, [EZCode Installer](https://github.com/JBrosDevelopment/EZCode/releases/latest) was created to download the necessary programs and give optional installation for other programs. One of the programs (Test Environment) isn't on the Installer because it isn't made for just any user. If that is something that you might like to install, download it directly from GitHub yourself! The current list of the programs available to install are: EZCode Core/EZPlayer, SLN Builder, and the EZ Integrated Development Environment (IDE).
+There are many programs that make up EZCode. To make it simple and prevent any errors, [EZCode Installer](https://github.com/JBrosDevelopment/EZCode/releases/latest) was created to download the necessary programs and give optional installation for other programs. One of the programs (Test Environment) isn't on the Installer because it isn't made for just any user. If that is something that you might like to install, download it directly from GitHub yourself! The current list of the programs available to install are: [EZ Player](Programs#ezplayer), [SLN Builder](Programs#sln-builder), and the [EZ Integrated Development Environment (IDE).](Programs#ez-ide)
 
 ### Website
 
