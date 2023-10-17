@@ -1,1 +1,3 @@
-# EZCode Documentation
+# EZCode
+## Syntax 
+# EZProj
