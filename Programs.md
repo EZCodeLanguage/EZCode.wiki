@@ -1,3 +1,13 @@
+# Installer
+
+The EZCode Installer is the best way to install EZCode and prevent future errors. 
+
+The Installer gives the options to `Uninstall` or `Install` EZCode. \
+If 'Uninstall' is selected, it will verify that you want to do that, and then it will uninstall EZCode. \
+If 'Install' is selected, A selection will appear on what to install (the programs in the page). \
+After that, it will clone a copy of EZCode and trim it up to only the EZCode Library and EZPlayer-WinForms directories from the repository. It clones it to `C:/Users/<USERNAME>/AppData/Roaming/EZCode`. \
+After that, It installs the optional and mandatory programs to `C:/Program Files/EZCode/`.
+
 # EZPlayer
 
 The EZCode Player will take a _ezcode_ or _ezproj_ file and try to execute it using EZCode.
