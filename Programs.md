@@ -8,4 +8,8 @@ Now the Player will see the extension and if it is an _ezproj_ file, then it wil
 
 The Debug option (debug:"true") will add another window only if the project is also a window project. This extra window will record any errors and will have an easy way to quit the program.
 
-There are more options that will affect the way the player works, but find that in the [EZProj Syntax Wiki](../Docs#EZProj).
+There are more options that will affect the way the player works, but find that in the [EZProj Syntax Wiki](Docs#EZProj).
+
+# SLN Builder
+
+# EZ IDE
