@@ -22,7 +22,7 @@ There are more options that will affect the way the player works, but find that 
 
 # SLN Builder
 
-The SLN Builder will take your _ezproj_ file and will build a Visual Studio Project for it. First it will start with converting the _ezproj_ file into EZCode. This bit of code is what is used for making the _sln_ file and main **Program.cs** file:
+The SLN Builder will take your _ezproj_ file and will build a Visual Studio Project for it. First it will start with converting the _ezproj_ file into EZCode. This bit of code is what is used for making the **sln** file and main **Program.cs** file:
 ```csharp
 string slnContents = @"Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
