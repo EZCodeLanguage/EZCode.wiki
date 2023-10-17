@@ -14,7 +14,7 @@ EZCode has simple syntax designed to make coding easy. There are two sets of syn
 
 ### Programs
 
-There are many programs that make up EZCode. To make it simple and prevent any errors, [EZCode Installer](https://github.com/JBrosDevelopment/EZCode/releases/latest) was created to download the necessary programs and give optional installation for other programs. One of the programs (Test Environment) isn't on the Installer because it isn't made for just any user. If that is something that you might like to install, download it directly from GitHub yourself! The current list of the programs available to install are: [EZ Player](Programs#ezplayer), [SLN Builder](Programs#sln-builder), and the [EZ Integrated Development Environment (IDE).](Programs#ez-ide)
+There are many programs that make up EZCode. To make it simple and prevent any errors, [EZCode Installer](https://github.com/JBrosDevelopment/EZCode/releases/latest) was created to download the necessary programs and give optional installation for other programs. One of the programs (Test Environment) isn't on the Installer because it isn't made for just any user. If that is something that you might like to install, download it directly from GitHub yourself! The current list of the programs available to download from the [Installer](Programs#installer) are: [EZ Player](Programs#ezplayer), [SLN Builder](Programs#sln-builder), and the [EZ Integrated Development Environment (IDE).](Programs#ez-ide)
 
 ### Website
 
