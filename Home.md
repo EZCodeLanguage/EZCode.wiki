@@ -10,7 +10,7 @@ EZCode's supported file extensions are _.ezcode_ and _.ezproj_. The _ezcode_ ext
 
 ### Syntax
 
-EZCode has simple syntax designed to make coding easy. There are two sets of syntax, the main one being [EZCode](Docs#ezcode). The second syntax is [EZProj](Docs#ezproj). 
+EZCode has simple syntax designed to make coding easy. There are two sets of syntax, the main one being [EZCode](EZCode-Docs#ezcode). The second syntax is [EZProj](EZProject-Docs#ezproj). 
 
 ### Programs
 
