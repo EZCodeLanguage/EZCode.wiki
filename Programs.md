@@ -75,4 +75,4 @@ It then imports the EZCode Library as one of the child directories. If a version
 
 # EZ IDE
 
-This program is still in development.
+This program is still in development... [docs](ide-docs)
