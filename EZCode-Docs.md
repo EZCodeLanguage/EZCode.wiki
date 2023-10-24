@@ -2,6 +2,16 @@
 
 ## Syntax
 
+<details open>
+<summary><h3>Directory</h3></summary>
+
+- [Await](#await)
+- [BringTo](#bringto)
+- [Clear](#clear)
+- [Destroy](#destroy)
+
+</details>
+
 The complete EZCode Syntax. Ordered by alphabetical order. For quick Syntax, also see [README.md](https://github.com/JBrosDevelopment/EZCode/blob/master/README.md).
 
 ### Await
