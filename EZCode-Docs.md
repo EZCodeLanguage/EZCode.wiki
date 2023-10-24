@@ -3,7 +3,7 @@
 ## Syntax
 
 <details open>
-<summary><h3>Directory</h3></summary>
+<summary><strong>Directory</strong></summary>
 
 - [Await](#await)
 - [BringTo](#bringto)
