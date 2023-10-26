@@ -49,6 +49,64 @@ This code will ask for the name of the user, clears the console, and then welcom
 
 The keyword `destroy` is used to destroy a control. When an object is destroyed, it can never be accessed again. An error will occur if it is trying to be accessed. `destroy controlName` is the correct syntax, but there is also `destroy controlName argument`. This will only destroy the control if the [argument](#arguments) is `true`.
 
+### Else
+
+The `else` statement is only useful after an [`if`](#if) statement. If the `if` statement's argument is `false`, then the code inside the `else` statement will run. The syntax for this is very simple, `else : code...` or `else : { code_inside_brackets }`. If the `else` statement does not use brackets, then it will execute the next line of code, whether that be right after the colon, or on the next line. 
+```
+if false : // Nothing
+else : {
+    // Code
+}
+```
+This code will skip over the `if` and go straight to the `else` because the if statement's argument is false.
+
+### Event
+
+The `event` keyword is for controls or windows. This acts as a trigger for the inputted action. Whenever the control or window is triggered, it can play the inputted method or file. The correct syntax is `event control_or_window eventType filePath_or_method`. 
+```
+shape player
+event player click ~/player_clicked.ezcode`
+```
+In this example, a control named 'player' is created. It is then given the event `click` set to a file. If this control is clicked, then the file will be played. 
+
+The list of events for controls: 
+- `click` when the control is clicked by the mouse
+- `hover` when the mouse hovers over the control
+- `move` when the control's position changes
+- `scale` when the control's width or height changes
+- `backcolor` when the control's backcolor changes
+- `forecolor` when the control's forecolor (text color) changes
+- `image` when the control's image is changed
+- `imagelayout` when the control's [imagelayout](#imagelayout) (ex. tile, zoom, etc)
+- `font` when the control's font is changed 
+- `text` when the control's text is changed
+
+The list of events for windows:
+
+- `click` when the window is clicked by the mouse
+- `hover` when the mouse hovers over the window 
+- `move` when the window's position changes
+- `scale` when the window's width or height changes
+- `backcolor` when the window's backcolor changes
+- `forecolor` when the window's forecolor (text color) changes
+- `image` when the window's image is changed
+- `imagelayout` when the window's [imagelayout](#imagelayout) (ex. tile, zoom, etc)
+- `font` when the window's font is changed
+- `text` when the window's text is changed
+- `focused` when the window is the active window
+- `controladded` when a window is displayed to the window
+- `controlremoved` when a window is removed from the window
+- `defocused` when the window stops being the active window
+- `close` when the window is closed
+- `open` when the window is open
+- `enabledchanged` when the window becomes enabled or uneneabled
+- `keydown` when a key is pressed down and the window is focused
+- `keyup` when a key lifted and the window is focused
+- `keypress` when a key is pressed while window is focused
+- `resize` when the window's width or height changes
+- `resizestart` when the window starts changing size
+- `resizeend` when the window finishes changing size
+
 ## Not finished
 
 Still working on the docs... please to the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion boarded
