@@ -9,6 +9,8 @@
 - [BringTo](#bringto)
 - [Clear](#clear)
 - [Destroy](#destroy)
+- [File](#file)
+- [Global](#global)
 
 </details>
 
@@ -106,6 +108,40 @@ The list of events for windows:
 - `resize` when the window's width or height changes
 - `resizestart` when the window starts changing size
 - `resizeend` when the window finishes changing size
+
+### File
+
+The `file` keyword is used to manipulate files. There is `read`, `write`, validpath`,  `play`, `playproj`, `create`, `exists`, and `delete`. The following syntax is:
+- `file read filepath`: This reads a file and outputs the contents.
+  - `file read C:/file.txt => file_contents`
+- `file write text_or_var filepath`: This writes contents to a file. 
+  - `file write This\_is\_a\_test\_file C:/file.txt`: writes to a file
+  - `file write This\_is\_a\_test\_file C:/file.txt => result`: Outputs a boolean if writing was successful
+- `file validpath text_or_var`: This returns a boolean if the inputted text could be a valid file.
+  - ```
+    var inputted_file : input console
+    file validpath inputted_file => valid
+    if valid : print Valid Path!
+    else : print Invalid Path ):
+    ```
+- `file play filepath`: This plays a file using EZCode.
+  - `file play ~/code.ezcode`: Plays the file in the program
+  - `file play ~/code.ezcde => results`: This outputs the console of the file into a variable`
+- `file playproj filepath`: This plays a EZProj file
+  - `file playproj ~/Project.ezproj`: Plays the project in the program
+  - `file playproj ~/Project.ezproj => result` This outputs the console of the file into a variable
+- `file create filepath`: This creates a file and outputs a boolean if successful
+  - `file create file.txt`: Creates the file
+  - `file create file.txt => result` Creates the file and outputs boolean if successful
+- `file exists filepath`: This outputs a boolean if file exists
+  - `file exists C:/Project/file.txt => result`
+- `file delete filepath`
+  - `file delete ~/file.txt`: Deletes the file
+  - `file delete ~/file.txt => result` Delets the file and outputs a boolean if successful 
+
+The `file` keyword uses output characters to output the results. See [Output Characters](#output-character).
+
+### Global
 
 ## Not finished
 
