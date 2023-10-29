@@ -111,7 +111,7 @@ The list of events for windows:
 
 ### File
 
-The `file` keyword is used to manipulate files. There is `read`, `write`, validpath`,  `play`, `playproj`, `create`, `exists`, and `delete`. The following syntax is:
+The `file` keyword is used to manipulate files. There is `read`, `write`, `validpath`, `play`, `playproj`, `create`, `exists`, and `delete`. The following syntax is:
 - `file read filepath`: This reads a file and outputs the contents.
   - `file read C:/file.txt => file_contents`
 - `file write text_or_var filepath`: This writes contents to a file. 
