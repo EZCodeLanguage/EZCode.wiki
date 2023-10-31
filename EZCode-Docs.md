@@ -1,6 +1,13 @@
 # EZCode
 
-## Syntax
+<details open>
+<summary><strong>Directory</strong></summary>
+
+- [Keywords](#keywords)
+
+</details>
+
+## Keywords
 
 <details open>
 <summary><strong>Directory</strong></summary>
@@ -11,6 +18,20 @@
 - [Destroy](#destroy)
 - [File](#file)
 - [Global](#global)
+- [Group](#group)
+- [If](#if)
+- [Input](#input)
+- [Intersects](#intersects)
+- [label](#label)
+- [list](#list)
+- [Loop](#loop)
+- [MessageBox](#messagebox)
+- [Print](#print)
+- [Stop](#stop)
+- [Sound](#sound)
+- [Textbox](#textbox)
+- [Variable](#variable)
+- [Window](#window)
 
 </details>
 
@@ -162,15 +183,49 @@ The `group` keyword is used to declare a group. A group is an array of controls 
 - `group name new`: Creates a new group 
 - `group name new : controls...`: Creates a new group and adds controls to it
 - `group name add controlName`: Adds a control to the group
-- `group name equals index controlName`: stilll working on it...
-- `group name remove index_or_name`
-- `group name clear`
-- `group name destroy`
-- `group name destroyall`
-- `group name change : properties...`
-- `group name argument change : properties...`
+- `group name equals index controlName`: Replaces the controls with the corresponding index with the control inputted
+- `group name remove index_or_name`: Removes a control from the group by name or index
+- `group name clear`: Clears all of the controls from the group (does not affect the controls)
+- `group name destroy`: Destroys the group making it inaccessible (does not affect the controls)
+- `group name destroyall`: Destroys all of the controls in the group as well as the group
+- `group name change : properties...`: Changes all controls in the group relative to the inputted properties (Ex: controls's 'x' value is '5.' the inputted properties are '10' so the new control's properties are '15')
+- `group name argument change : properties...`: If the agrument is true, this changes all controls in the group to the properties, else it changes them relative to the controls properties
 
+```
+shape s x:0
+label l x:5
+button b x:10
+textbox t x:15
 
+group g new : s, l, b, t
+group g change : x:50 // offsets all control's x positions by 50
+```
+
+### If
+
+### Input
+
+### Intersects
+
+### Label
+
+### List
+
+### Loop
+
+### MessageBox
+
+### Print
+
+### Shape
+
+### Sound
+
+### Textbox
+
+### Variable
+
+### Window
 
 ## Not finished
 
