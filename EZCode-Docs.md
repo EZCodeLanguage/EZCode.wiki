@@ -143,6 +143,36 @@ The `file` keyword uses output characters to output the results. See [Output Cha
 
 ### Global
 
+The `global` keyword is used for declaring a variable, list, group, or control. It's placed before the keyword to make it global. When a method runs, all variables, groups, lists, or controls from the method that ran it are inaccessible unless they are declared global.
+```
+method start
+global var text \!
+txtMaker : Hello World
+endmethod
+
+method txtMaker : something:\!
+text = 'something'
+endmethod
+```
+This is the main way of using the `global` keyword. The reason that `global` is necessary is so that variables, groups, lists, and controls can be used across different methods.
+
+### Group
+
+The `group` keyword is used to declare a group. A group is an array of controls and is used to change the properties of all of the controls in the group. There is a way to create a new group `new`, add a control `add`, replace `equals`, remove a control `remove`, clear all of the controls `clear`, destroy the group `destroy`, destroy the group and destroy all of the controls in it `destroyall`, and change the properties of all of the controls `change`.
+- `group name new`: Creates a new group 
+- `group name new : controls...`: Creates a new group and adds controls to it
+- `group name add controlName`: Adds a control to the group
+- `group name equals index controlName`: stilll working on it...
+- `group name remove index_or_name`
+- `group name clear`
+- `group name destroy`
+- `group name destroyall`
+- `group name change : properties...`
+- `group name argument change : properties...`
+
+
+
 ## Not finished
 
 Still working on the docs... please to the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion boarded
+***
