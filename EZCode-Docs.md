@@ -37,8 +37,6 @@
 
 The complete EZCode Syntax. Ordered by alphabetical order. For quick Syntax, also see [README.md](https://github.com/JBrosDevelopment/EZCode/blob/master/README.md).
 
-###### df
-
 ### Await
 
 The `await` keyword is used to delay the program. It can be used in two ways. One, `await milliseconds` where `milliseconds is a number, will delay the program by the inputted time.
