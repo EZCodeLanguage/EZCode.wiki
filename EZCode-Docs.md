@@ -213,7 +213,7 @@ loop 100 {
 }
 ```
 
-To extend the argument to have more than one condition is can be done with the `and` (also `&`) and `or` keywords. An example `if a = 1 & b = 2 : ` This statement will be true only if `a` is equal to one and `b` is equal to two. If an if statement is true, then it will run the code after the `:`, whether it be right after it, the next line, in a couple lines, or if the code is in brackets (`{`, `}`}).
+To extend the argument to have more than one condition is can be done with the `and` (also `&`) and `or` keywords. An example `if a = 1 & b = 2 : ` This statement will be true only if `a` is equal to one and `b` is equal to two. If an if statement is true, then it will run the code after the `:`, whether it be right after it, the next line, in a couple lines, or if the code is in brackets (`{`, `}`).
 
 ``` 
 if a = 1 or b = 2 : {
