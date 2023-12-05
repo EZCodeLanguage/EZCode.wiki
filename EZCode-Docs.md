@@ -203,6 +203,16 @@ group g change : x:50 // offsets all control's x positions by 50
 
 ### If
 
+The `if` statement is used for executing code only if the argument given is true. An `argument` is a boolean value. Here is a common use of the `if` statement
+
+```
+var number 0
+loop 100 {
+    if number > 50 : // execute code
+    number + 1
+}
+```
+
 ### Input
 
 ### Intersects
