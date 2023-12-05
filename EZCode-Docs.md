@@ -203,7 +203,7 @@ group g change : x:50 // offsets all control's x positions by 50
 
 ### If
 
-The `if` statement is used for executing code only if the argument given is true. An `argument` is a boolean value. Here is a common use of the `if` statement
+The `if` statement is used for executing code only if the argument given is true. An `argument` is a boolean value. The syntax for it is simple `if argument : `. Here is a common use of the `if` statement
 
 ```
 var number 0
@@ -212,6 +212,17 @@ loop 100 {
     number + 1
 }
 ```
+
+To extend the argument to have more than one condition is can be done with the `and` (also `&`) and `or` keywords. An example `if a = 1 & b = 2 : ` This statement will be true only if `a` is equal to one and `b` is equal to two. If an if statement is true, then it will run the code after the `:`, whether it be right after it, the next line, in a couple lines, or if the code is in brackets (`{`, `}`}).
+
+``` 
+if a = 1 or b = 2 : {
+    a = 0
+    b = 0
+}
+```
+
+In this example, the code in the brackets will only run if the argument is true. Also, if wanted, the opening bracket does not need to be right after the colon, but can be on the proceeding lines.
 
 ### Input
 
