@@ -226,6 +226,13 @@ In this example, the code in the brackets will only run if the argument is true.
 
 ### Input
 
+The `input` keyword is used for getting inputs from the computer. The syntax is as follows.
+- `input console`: waits for the user to input into the console.
+    - `input console => var_input`: `var_input` is equal to what the user inputted into the console.
+- `input key`: returns all of the Keys being pressed as text.
+    - `input key => keys`: `keys` is equal to all of the keys being pressed separated by `, `. As an example, if 'A' and 'B' were being pressed at the same time, then the output would be `A, B`. 
+- `input key keyName` 
+
 ### Intersects
 
 ### Label
