@@ -226,12 +226,15 @@ In this example, the code in the brackets will only run if the argument is true.
 
 ### Input
 
-The `input` keyword is used for getting inputs from the computer. The syntax is as follows.
+The `input` keyword is used for getting inputs from the computer. This keyword outputs its value using output characters ( See [Output Characters](#output-character)). The syntax is as follows.
 - `input console`: waits for the user to input into the console.
     - `input console => var_input`: `var_input` is equal to what the user inputted into the console.
 - `input key`: returns all of the Keys being pressed as text.
     - `input key => keys`: `keys` is equal to all of the keys being pressed separated by `, `. As an example, if 'A' and 'B' were being pressed at the same time, then the output would be `A, B`. 
-- `input key keyName` 
+- `input key keyName`: returns a boolean if the key is being pressed.
+    -`input key Space => space`: space is equal to `1` or `0` depending on the space bar being pressed.
+- `input mouse wheel`: returns `1`, `0`, or `-1` depending on the state of the mouse wheel.
+- `input mouse wheel raw`: returns the raw output of the mouse wheel. Effected by speed of mouse wheel. See [Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.mouseeventargs.delta?view=windowsdesktop-8.0#:~:text=Int32-,A%20signed%20count%20of%20the%20number%20of%20detents%20the%20mouse%20wheel%20has%20rotated%2C%20multiplied%20by%20the%20WHEEL_DELTA%20constant.,-Examples).
 
 ### Intersects
 
