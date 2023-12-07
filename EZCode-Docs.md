@@ -232,9 +232,16 @@ The `input` keyword is used for getting inputs from the computer. This keyword o
 - `input key`: returns all of the Keys being pressed as text.
     - `input key => keys`: `keys` is equal to all of the keys being pressed separated by `, `. As an example, if 'A' and 'B' were being pressed at the same time, then the output would be `A, B`. 
 - `input key keyName`: returns a boolean if the key is being pressed.
-    -`input key Space => space`: space is equal to `1` or `0` depending on the space bar being pressed.
+    -`input key Space => space`: `space` is equal to `1` or `0` depending on the space bar being pressed.
 - `input mouse wheel`: returns `1`, `0`, or `-1` depending on the state of the mouse wheel.
 - `input mouse wheel raw`: returns the raw output of the mouse wheel. Effected by speed of mouse wheel. See [Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.mouseeventargs.delta?view=windowsdesktop-8.0#:~:text=Int32-,A%20signed%20count%20of%20the%20number%20of%20detents%20the%20mouse%20wheel%20has%20rotated%2C%20multiplied%20by%20the%20WHEEL_DELTA%20constant.,-Examples).
+- `input mouse button`: returns all of the mouse buttons being pressed as text.
+    - `input mouse button => btns`: `btns` is equal to all of the mouse buttons being pressed separated by `, `. As an example, if the 'Left' and 'Right' mouse buttons were being pressed at the same time, then the output would be `Left, Right`.
+- `input mouse button buttonName`: returns a boolean if the mouse button is being pressed.
+    -`input mouse buttob Left => click`: `click` is equal to `1` or `0` depending on the left button being pressed.
+- `input mouse position`: returns a value of the `x` and `y` positions of the mouse formatted as `x, y`.
+- `input mouse position X_or_Y`: returns the value of the position of the mouse axis.
+    - `input mouse position x => mouse_x`: `mouse_x` is equal to the x position of the mouse
 
 ### Intersects
 
