@@ -4,6 +4,10 @@
 <summary><strong>Directory</strong></summary>
 
 - [Keywords](#keywords)
+- [Properties](#properties)
+- [Arguments](#arguments)
+- [Output Characters](#output-character)
+- [Special Characters](#special-characters)
 
 </details>
 
@@ -14,8 +18,10 @@
 
 - [Await](#await)
 - [BringTo](#bringto)
+- [Button](#button)
 - [Clear](#clear)
 - [Destroy](#destroy)
+- [Else](#else)
 - [File](#file)
 - [Global](#global)
 - [Group](#group)
@@ -56,6 +62,17 @@ shape player
 bringto front player
 ```
 A common use of the `bringto` keyword is to make sure the control added is sent to the front. Or if there is a background that is declared after another control, to send the background to the back.
+
+### Button
+
+The `button` keyword is used to create a button. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `button name` or `button name properties`. The default values for the properties are as follows. `backcolor:[255;255;255]`, `x:0`, `y:0`, `width:75`, and `height:25`.
+```
+button btn1                                 // create a button with default values
+button btn2 x:50, y:50, text:Press Me!      // create a button with custom values
+event btn2 click On_Click_Method            // set the trigger for when the button gets clicked
+btn1 width:150                              // change the properties of a button
+```
+See [Properties](#properties) for more details on property values. 
 
 ### Clear
 
@@ -245,7 +262,22 @@ The `input` keyword is used for getting inputs from the computer. This keyword o
 
 ### Intersects
 
+The `intersects` keyword was made for checking if two controls are intersecting each other. It uses [Output Characters](#output-character) to return values. The syntax is simple: `intersects conntol_1 control_2`. An example of this being used is as follows.
+```
+shape obj1
+textbox obj2
+intersects obj1 obj2 => touching
+```
+
 ### Label
+
+The `label` keyword is used to create a label. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `label name` or `label name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `backcolor:[255;255;255]`, and `autosize:true`.
+```
+label lb1                                 // create a label with default values
+label lb2 x:50, y:50, text:Hello World    // create a label with custom values
+lb1 text:Hurray                           // change the properties of a label
+```
+See [Properties](#properties) for more details on property values. 
 
 ### List
 
@@ -257,9 +289,25 @@ The `input` keyword is used for getting inputs from the computer. This keyword o
 
 ### Shape
 
+The `shape` keyword is used to create a shape. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `shape name` or `shape name properties`. The default values for the properties are as follows. `backcolor:[0;0;0]`, `x:0`, `y:0`, `width:50`, and `height:50`.
+```
+shape shp1                                 // create a shape with default values
+shape shp2 x:50, y:50                      // create a shape with custom values
+shp1 width:150                             // change the properties of a shape
+```
+See [Properties](#properties) for more details on property values. 
+
 ### Sound
 
 ### Textbox
+
+The `textbox` keyword is used to create a textbox. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `textbox name` or `textbox name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `width:75`, `height:50`, and `backcolor:[255;255;255]`.
+```
+textbox tbox1                                 // create a textbox with default values
+textbox tbox2 x:50, y:50, text:Hello World    // create a textbox with custom values
+tbox1 text:John Doe                           // change the properties of a textbox
+```
+See [Properties](#properties) for more details on property values. 
 
 ### Variable
 
