@@ -8,6 +8,7 @@
 - [Arguments](#arguments)
 - [Output Characters](#output-character)
 - [Special Characters](#special-characters)
+- [System and References](#system-and-reference)
 
 </details>
 
@@ -391,7 +392,37 @@ Up : input key up
 
 ### Window
 
-## Not finished
+The `window` keyword is used to create a window. A window is a WinForms window. The syntax is as follows. Create a new window `new`, change the properties `change`, clear controls in window `clear`, open the window `open`, close the window `close`, display a control on the window `display`, destroy the window `destroy`.
+- `window name new`: Creates a new window 
+- `window name new : properties...`: Creates a new window and sets it's properties
+- `window name change : properties...`: Changes the windo's properties
+- `window name clear`: Clears all of the controls from the window
+- `window name open`: Opens the window
+- `window name close`: Close the window
+- `window name display controlName`: Display a control to the window
+- `window name destroy`: Destroys the window making it inaccessible (does not affect the controls)
+See [Properties](#properties) for more information on properties
+Windows are accessible from any method. There is no `global window`.
 
-*Still working on the docs... please to the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion boarded*
+## Properties
+
+### Control's Properties
+
+### Window's Properties
+
+## Argument
+
+Info
+
+### Question Mark Syntax
+
+## Output Characters {#output-character}
+
+## Special Characters
+
+## System and References
+
+# Not finished
+
+*Still working on the docs... please use the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion board*
 ***
