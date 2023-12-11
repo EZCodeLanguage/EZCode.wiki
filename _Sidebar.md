@@ -1,5 +1,5 @@
 # EZCode Wiki
-Here is the EZCode Wiki. In it includes the official docs for EZCode, EZProj, and many other programs.
+Here is the EZCode Wiki. In it includes the official docs for EZCode, EZProj, and other programs.
 - ### **[EZCode Docs](EZCode-Docs)**
 - ### [Overview](Home)
 - ### [Programs](Programs)
