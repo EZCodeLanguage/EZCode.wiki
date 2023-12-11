@@ -118,7 +118,7 @@ The list of events for controls:
 - `backcolor` when the control's backcolor changes
 - `forecolor` when the control's forecolor (text color) changes
 - `image` when the control's image is changed
-- `imagelayout` when the control's [imagelayout](#imagelayout) (ex. tile, zoom, etc)
+- `imagelayout` when the control's imagelayout (ex. tile, zoom, etc)
 - `font` when the control's font is changed 
 - `text` when the control's text is changed
 
@@ -131,7 +131,7 @@ The list of events for windows:
 - `backcolor` when the window's backcolor changes
 - `forecolor` when the window's forecolor (text color) changes
 - `image` when the window's image is changed
-- `imagelayout` when the window's [imagelayout](#imagelayout) (ex. tile, zoom, etc)
+- `imagelayout` when the window's imagelayout (ex. tile, zoom, etc)
 - `font` when the window's font is changed
 - `text` when the window's text is changed
 - `focused` when the window is the active window
@@ -299,7 +299,7 @@ To access a value from a list, use `listName:index`. An example of this being us
 
 ### Loop
 
-The `loop` statement is used to loop through code. Its syntax is simple, `loop loopTimes { }` or `loop argument { }`. The statement will loop through all of the code within its brackets. It can loop by an [argument](#argument) or by a number. Here are some common examples of it being used.
+The `loop` statement is used to loop through code. Its syntax is simple, `loop loopTimes { }` or `loop argument { }`. The statement will loop through all of the code within its brackets. It can loop by an [argument](#arguments) or by a number. Here are some common examples of it being used.
 ```
 var notQuit true
 
@@ -410,7 +410,7 @@ Windows are accessible from any method. There is no `global window`.
 
 ### Window's Properties
 
-## Argument
+## Arguments
 
 Info
 
