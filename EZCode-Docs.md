@@ -341,6 +341,15 @@ See [Properties](#properties) for more details on property values.
 
 ### Sound
 
+The `sound` keyword is used to create an instance of a sound player. Here is the syntax.
+- `sound stopall`: Stops all sounds playing
+- `sound volume value`: Sets the volume of all sounds (0 - 1)
+- `sound name new filepath`: Creates a new sound instance from the file
+- `sound name play`: Plays the sound
+- `sound name playloop`: Plays the sound in a loop
+- `sound name stop`: Stops the sound
+- `sound name destroy`: Destroys the sound completely
+
 ### Textbox
 
 The `textbox` keyword is used to create a textbox. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `textbox name` or `textbox name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `width:75`, `height:50`, and `backcolor:[255;255;255]`.
@@ -352,6 +361,33 @@ tbox1 text:John Doe                           // change the properties of a text
 See [Properties](#properties) for more details on property values. 
 
 ### Variable
+
+The `var` keyword is used to create a variable. A variable is an instance that holds a value. It has very simple syntax, `var name value` or `var name : code_output`. Here are some examples,
+- `var name John Doe`: This creates a variable named `name` and sets its value to `John Doe`
+- `var readFile : file read ~/text.txt`: This creates a variable named `readFile` and sets its value to whatever `text.txt` contains.
+```
+var pos_x 50
+var pos_y 25
+shape Player x:pos_x, y:pos_y
+```
+```
+var KeyInput : input key
+```
+Var's value can be changed with the `=`, `+`, `-`, `/`, or `:`. Here are some examples.
+```
+var x 0
+loop 50 {
+   x + 1
+}
+```
+```
+var text
+text = Hello World
+```
+```
+var Up 0
+Up : input key up
+```
 
 ### Window
 
