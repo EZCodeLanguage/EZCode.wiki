@@ -6,7 +6,7 @@
 - [Keywords](#keywords)
 - [Properties](#properties)
 - [Arguments](#arguments)
-- [Output Characters](#output-character)
+- [Output Characters](#output-characters)
 - [Special Characters](#special-characters)
 - [System and References](#system-and-reference)
 
@@ -178,7 +178,7 @@ The `file` keyword is used to manipulate files. There is `read`, `write`, `valid
   - `file delete ~/file.txt`: Deletes the file
   - `file delete ~/file.txt => result` Delets the file and outputs a boolean if successful 
 
-The `file` keyword uses output characters to output the results. See [Output Characters](#output-character).
+The `file` keyword uses output characters to output the results. See [Output Characters](#output-characters).
 
 ### Global
 
@@ -244,7 +244,7 @@ In this example, the code in the brackets will only run if the argument is true.
 
 ### Input
 
-The `input` keyword is used for getting inputs from the computer. This keyword outputs its value using output characters ( See [Output Characters](#output-character)). The syntax is as follows.
+The `input` keyword is used for getting inputs from the computer. This keyword outputs its value using output characters ( See [Output Characters](#output-characters)). The syntax is as follows.
 - `input console`: waits for the user to input into the console.
     - `input console => var_input`: `var_input` is equal to what the user inputted into the console.
 - `input key`: returns all of the Keys being pressed as text.
@@ -263,7 +263,7 @@ The `input` keyword is used for getting inputs from the computer. This keyword o
 
 ### Intersects
 
-The `intersects` keyword was made for checking if two controls are intersecting each other. It uses [Output Characters](#output-character) to return values. The syntax is simple: `intersects conntol_1 control_2`. An example of this being used is as follows.
+The `intersects` keyword was made for checking if two controls are intersecting each other. It uses [Output Characters](#output-characters) to return values. The syntax is simple: `intersects conntol_1 control_2`. An example of this being used is as follows.
 ```
 shape obj1
 textbox obj2
@@ -416,7 +416,7 @@ Info
 
 ### Question Mark Syntax
 
-## Output Characters {#output-character}
+## Output Characters
 
 ## Special Characters
 
