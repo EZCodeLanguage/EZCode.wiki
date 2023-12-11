@@ -281,11 +281,53 @@ See [Properties](#properties) for more details on property values.
 
 ### List
 
+The `list` keyword is used to declare a list. A list is an array of values and is used to store and use values in the list. There is a way to create a new list `new`, add a value `add`, replace `equals`, remove a value `remove`, clear all of the values `clear`, and destroy the list `destroy`.
+- `list name new`: Creates a new list 
+- `list name new : values...`: Creates a new list and adds values to it
+- `list name add valueName`: Adds a value to the list
+- `list name equals index valueName`: Replaces the values with the corresponding index with the value inputted
+- `list name remove index`: Removes a value from the list by the index
+- `list name clear`: Clears all of the values from the list
+- `list name destroy`: Destroys the list making it inaccessible
+An example of `list` is as follows.
+```
+var name John Doe
+list main new : Hello, 'name'
+```
+To access a value from a list, use `listName:index`. An example of this being used is in the [Loop Statement](#loop).
+
 ### Loop
+
+The `loop` statement is used to loop through code. Its syntax is simple, `loop loopTimes { }` or `loop argument { }`. The statement will loop through all of the code within its brackets. It can loop by an [argument](#argument) or by a number. Here are some common examples of it being used.
+```
+var notQuit true
+
+loop notQuit {
+    // code...
+}
+```
+The code above creates a program loop which will loop until the variable `notQuit` becomes false.
+```
+list values new : a, b, c, d, e, f
+var i 0
+loop values:length {
+    print values:i
+    i + 1
+}
+```
+The code above loops through a list and prints the list's values.
 
 ### MessageBox
 
+The `messagebox` keyword is used to display a message to the user through a Window's popup message. The syntax is simple, `messagebox` title text`.
+
 ### Print
+
+The `print` keyword has the simple function of printing values to the console. The syntax is simple, `print text...`. Here is a simple example.
+```
+var name John Doe
+print Hello, `name`
+```
 
 ### Shape
 
@@ -315,5 +357,5 @@ See [Properties](#properties) for more details on property values.
 
 ## Not finished
 
-Still working on the docs... please to the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion boarded
+*Still working on the docs... please to the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion boarded*
 ***
