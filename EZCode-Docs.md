@@ -406,7 +406,36 @@ Windows are accessible from any method. There is no `global window`.
 
 ## Properties
 
+Properties are the different values a control or window has. Properties are separated by commas. The value is set with colon. `shape name x:50, y:50`. 
+
 ### Control's Properties
+
+- `id`: This is used for having another way of identifying a control. This can be used to check what control it is, or to call the control using the id.
+  - ```
+    shape name id:shape1
+    shape1 x:50
+    ```
+- `focus`: This is used to set the control as the focus control. Takes [argument](#arguments).
+- `readonly`: This is used only for [textboxes](#textbox). It will make the user unable to change the text of the textbox. Takes [argument](#arguments).
+- `enable`: This will enable or unenable the control. Takes [argument](#arguments).
+- `font`: This is used to change the font of the control. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
+  - `label name text:Hello World, font:[Consolas;15;Bold]`
+- `point` or `points`: This is only used for [shapes](#shape). It is for setting custom points of the shape. The syntax is as follows: `points:[(0*0);(50*0);(50*50)]`. The whole thing is inside `[ ]`. Each point is seperated by `;`. Each position is seperated by `*`. The example shown creates a right triangle with the points (0, 0), (50, 0), and (50, 50).
+- `autosize` or `auto`: This is used with the text property. It sets the control's size to match the size of the text. Takes [argument](#arguments).
+- `multiline` or `multi`: This is only used for [textboxes](#textbox). Sets if the textbox is allowed to be multi lined. Takes [argument](#arguments).
+- `wordwrap` or `wrap`: This is only used for [textboxes](#textbox). Sets if the text allows scroll or wraps around to the next side. Needs `multiline` to be true. Takes [argument](#arguments).
+- `verticalscrollbar` or `vertical`: This is only used for [textboxes](#textbox). Sets if the vertical scrollbar should show on the textbox. Needs `multiline` and `wordwrap` to be true. Takes [argument](#arguments).
+- `horizantalscrollbar` or `horizantal`: This is only used for [textboxes](#textbox). Sets if the horizantal scrollbar should show on the textbox. Needs `multiline` and `wordwrap` to be true. Takes [argument](#arguments).
+- `text` or `t`: The text the control shows. Only applies to [button](#button), [textbox](#textbox), or [label](#label). Takes any text.
+- `x`: The x position of the control. Takes a number.
+- `y`: The Y position of the control Takes a number.
+- `height` or `h`: The height of the control. Takes a number.
+- `width` or `w`:  The width of the control. Takes a number.
+- `backcolor`, `bc`, or `bg`: 
+- `forecolor`, `fc`, or `fg`: 
+- `poly` or `p`: 
+- `image`: 
+- `imagelayout`: 
 
 ### Window's Properties
 
