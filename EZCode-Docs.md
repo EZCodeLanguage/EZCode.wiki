@@ -479,10 +479,22 @@ Properties are the different values a control or window has. Properties are sepa
 
 ## Arguments
 
-Info
+Arguments are a boolean value (true or false) that can be obtained from various options. First option is just inputting `true`, `false`, `yes`, `no`, `y`, `n`, `1`, or `0` as the value. These can be obtained from variables, 
+```
+var running true
+if running : // code
+```
+Another option is using the [Question Mark Syntax](#question-mark-syntax).
+
+If the argument is inside an [if statement](#if), then the argument uses a [conditional statement](#condition-syntax).
 
 ### Question Mark Syntax
 
+The Question Mark Syntax uses `?(condition)?` to get an argument. Inside these parenthesis, there can be a [condition statement](#condition-syntax) like, `?(x = 5)?`. In this example, if `x` is equal to `5`, then it will return true, else it will return false.
+
+### Condition Syntax
+
+A condition is when multiple values are compared. The conditional characters can be used `=` (equal), `>` (greater than), `<` (less than), or `!` (not). A combination can be used, `>=` which is greater than or equal to. To add multiple statements together, `and` (also `&`), or `or` can be used. As an example, `if x > 10 or y > 10` will return true if `x` or `y` are greater than 10. Another example, `if x <= 0 and x ! -5` will return true if x is less than or equal to 0 and not -5. `!` can also be used with a boolean, `if ! ruunning` will return true if `running` is false.
 ## Output Characters
 
 ## Special Characters
