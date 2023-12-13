@@ -439,6 +439,44 @@ Properties are the different values a control or window has. Properties are sepa
 
 ### Window's Properties
 
+- `focus`: This is used to set the window as the focus window. Takes [argument](#arguments).
+- `enable`: This will enable or unenable the window. Takes [argument](#arguments).
+- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
+- `autosize` or `auto`: This sets the window's size to match the controls withen it. Takes [argument](#arguments).
+- `text` or `t`: The text the window shows. Takes any text.
+- `x`: The x position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
+- `y`: The Y position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
+- `minheight`: The minumum height of the window. Takes a number.
+- `minwidth`:  The minumum width of the window. Takes a number.
+- `maxheight`: The maximum height of the window. Takes a number.
+- `maxwidth`:  The maximum width of the window. Takes a number.
+- `height` or `h`: The height of the window. Takes a number.
+- `width` or `w`:  The width of the window. Takes a number.
+- `backcolor`, `bc`, or `bg`: This controls the backcolor of the window. It's syntax is as follows: `bg:[R;G;B]`. The rgb values need to be 0 - 255.
+- `forecolor`, `fc`, or `fg`: This controls the forecolor of the window. It's syntax is as follows: `fg:[R;G;B]`. The rgb values need to be 0 - 255.
+- `image`: This is the background image of the window. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
+- `imagelayout`: This is the image layout of the window. It takes one of the following options, `tile`, `center`, `zoom`, `none`, or `stretch`.
+- `opacity`: This sets the opacity of the window and all of the controls in it.
+- `minimizebox`: This sets if the window shows the minimize box as an option for the window. Takes [argument](#arguments).
+- `maximizebox`: This sets if the window shows the maximize box as an option for the window. Takes [argument](#arguments).
+- `showicon`: This sets if the window should show the icon at the top left corner of the window. Takes [argument](#arguments).
+- `showintaskbar`: This sets if the window should show the icon in the taskbar. Takes [argument](#arguments).
+- `icon`: This is the icon of the window. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
+- `state`: This sets the state of the window, `maximized`, `minimized`, or `normal`.
+- `type`: This sets the type of window it it, 
+  - `none`: no top bar and can't move or resize
+  - `fixed3d`: has a slight 3D look on border. Can't resize
+  - `fixeddialog`: makes user unable to click any other window in the program until the window closes. Can't resize
+  - `fixedsingle`: can't resize
+  - `fixedtoolwindow`: makes window a tool window (no icon and only X button on top right) and can't resize
+  - `sizable`: normal window
+  - `sizabletoolwindow`: makes window a tool window (no icon and only X button on top right)
+- `startposition`: The start position of the window whenever the window opens.
+  - `manual`: manually set the position with `x`, and `y`
+  - `center`: sets the start position to the center of the screen
+  - `default`: sets the start position to the window's default (also default value of window)
+  - `defaultbounds`: sets the start position to the window's default bounds position.
+
 ## Arguments
 
 Info
@@ -450,6 +488,12 @@ Info
 ## Special Characters
 
 ## System and References
+
+### System References
+
+### Control References
+
+### Window References
 
 # Not finished
 
