@@ -486,7 +486,13 @@ The Question Mark Syntax uses `?(condition)?` to get an argument. Inside these p
 ### Condition Syntax
 
 A condition is when multiple values are compared. The conditional characters can be used `=` (equal), `>` (greater than), `<` (less than), or `!` (not). A combination can be used, `>=` which is greater than or equal to. To add multiple statements together, `and` (also `&`), or `or` can be used. As an example, `if x > 10 or y > 10` will return true if `x` or `y` are greater than 10. Another example, `if x <= 0 and x ! -5` will return true if x is less than or equal to 0 and not -5. `!` can also be used with a boolean, `if ! ruunning` will return true if `running` is false.
+
 ## Output Characters
+
+Output characters is a special syntax to output value from a line of code that allows it. [Input](#input), [file](#file), [intersects](#intersects) all give an output. There are 3 ways to get the output.
+- `code => var`: `=>` this will goes after the line of code and will create a variable with the output. `file read ~/file.txt => contents`, in this example a file is read and the contents is outputted to new variable named `contents`.
+- `code : var`: `:` this will goes after the line of code and will set the coorosponding variable to the output. `intersects ob_1 ob_2 : collision`, in this example, the code will check if `ob_1` and `ob_2` intersect. It will output the valu to a preexisting variable named `collision`.
+- `var : code`: `:` this will goes before the line of code and will set the variable to the output. `var keys : input key`, in this example, the code will get the keyboard input and set the value to the variable `keys`. This can also go to a preexisting variable, `Left : input key Left`.
 
 ## Special Characters
 
