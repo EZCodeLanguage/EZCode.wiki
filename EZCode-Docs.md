@@ -431,11 +431,11 @@ Properties are the different values a control or window has. Properties are sepa
 - `y`: The Y position of the control Takes a number.
 - `height` or `h`: The height of the control. Takes a number.
 - `width` or `w`:  The width of the control. Takes a number.
-- `backcolor`, `bc`, or `bg`: 
-- `forecolor`, `fc`, or `fg`: 
-- `poly` or `p`: 
-- `image`: 
-- `imagelayout`: 
+- `backcolor`, `bc`, or `bg`: This controls the backcolor of the control. It's syntax is as follows: `bg:[R;G;B]`. The rgb values need to be 0 - 255.
+- `forecolor`, `fc`, or `fg`: This controls the forecolor of the control. It's syntax is as follows: `fg:[R;G;B]`. The rgb values need to be 0 - 255.
+- `poly` or `p`: This is the polygon count for [shapes](#shape). Lowest is 3 (being a triangle) and there is no max. Takes a number.
+- `image`: This is the background image of the control. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
+- `imagelayout`: This is the image layout of the control. It takes one of the following options, `tile`, `center`, `zoom`, `none`, or `stretch`.
 
 ### Window's Properties
 
