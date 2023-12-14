@@ -386,7 +386,7 @@ Up : input key up
 The `window` keyword is used to create a window. A window is a WinForms window. The syntax is as follows. Create a new window `new`, change the properties `change`, clear controls in window `clear`, open the window `open`, close the window `close`, display a control on the window `display`, destroy the window `destroy`.
 - `window name new`: Creates a new window 
 - `window name new : properties...`: Creates a new window and sets it's properties
-- `window name change : properties...`: Changes the windo's properties
+- `window name change : properties...`: Changes the window's properties
 - `window name clear`: Clears all of the controls from the window
 - `window name open`: Opens the window
 - `window name close`: Close the window
@@ -411,12 +411,12 @@ Properties are the different values a control or window has. Properties are sepa
 - `enable`: This will enable or unenable the control. Takes [argument](#arguments).
 - `font`: This is used to change the font of the control. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
   - `label name text:Hello World, font:[Consolas;15;Bold]`
-- `point` or `points`: This is only used for [shapes](#shape). It is for setting custom points of the shape. The syntax is as follows: `points:[(0*0);(50*0);(50*50)]`. The whole thing is inside `[ ]`. Each point is seperated by `;`. Each position is seperated by `*`. The example shown creates a right triangle with the points (0, 0), (50, 0), and (50, 50).
+- `point` or `points`: This is only used for [shapes](#shape). It is for setting custom points of the shape. The syntax is as follows: `points:[(0*0);(50*0);(50*50)]`. The whole thing is inside `[ ]`. Each point is separated by `;`. Each position is separated by `*`. The example shown creates a right triangle with the points (0, 0), (50, 0), and (50, 50).
 - `autosize` or `auto`: This is used with the text property. It sets the control's size to match the size of the text. Takes [argument](#arguments).
 - `multiline` or `multi`: This is only used for [textboxes](#textbox). Sets if the textbox is allowed to be multi lined. Takes [argument](#arguments).
 - `wordwrap` or `wrap`: This is only used for [textboxes](#textbox). Sets if the text allows scroll or wraps around to the next side. Needs `multiline` to be true. Takes [argument](#arguments).
 - `verticalscrollbar` or `vertical`: This is only used for [textboxes](#textbox). Sets if the vertical scrollbar should show on the textbox. Needs `multiline` and `wordwrap` to be true. Takes [argument](#arguments).
-- `horizantalscrollbar` or `horizantal`: This is only used for [textboxes](#textbox). Sets if the horizantal scrollbar should show on the textbox. Needs `multiline` and `wordwrap` to be true. Takes [argument](#arguments).
+- `horizantalscrollbar` or `horizontal`: This is only used for [textboxes](#textbox). Sets if the horizontal scrollbar should show on the textbox. Needs `multiline` and `wordwrap` to be true. Takes [argument](#arguments).
 - `text` or `t`: The text the control shows. Only applies to [button](#button), [textbox](#textbox), or [label](#label). Takes any text.
 - `x`: The x position of the control. Takes a number.
 - `y`: The Y position of the control Takes a number.
@@ -433,7 +433,7 @@ Properties are the different values a control or window has. Properties are sepa
 - `focus`: This is used to set the window as the focus window. Takes [argument](#arguments).
 - `enable`: This will enable or unenable the window. Takes [argument](#arguments).
 - `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
-- `autosize` or `auto`: This sets the window's size to match the controls withen it. Takes [argument](#arguments).
+- `autosize` or `auto`: This sets the window's size to match the controls within it. Takes [argument](#arguments).
 - `text` or `t`: The text the window shows. Takes any text.
 - `x`: The x position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
 - `y`: The Y position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
@@ -445,16 +445,16 @@ Properties are the different values a control or window has. Properties are sepa
 - `width` or `w`:  The width of the window. Takes a number.
 - `backcolor`, `bc`, or `bg`: This controls the backcolor of the window. It's syntax is as follows: `bg:[R;G;B]`. The rgb values need to be 0 - 255.
 - `forecolor`, `fc`, or `fg`: This controls the forecolor of the window. It's syntax is as follows: `fg:[R;G;B]`. The rgb values need to be 0 - 255.
-- `image`: This is the background image of the window. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
+- `image`: This is the background image of the window. It takes in a file URL. If the URL is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
 - `imagelayout`: This is the image layout of the window. It takes one of the following options, `tile`, `center`, `zoom`, `none`, or `stretch`.
 - `opacity`: This sets the opacity of the window and all of the controls in it.
 - `minimizebox`: This sets if the window shows the minimize box as an option for the window. Takes [argument](#arguments).
 - `maximizebox`: This sets if the window shows the maximize box as an option for the window. Takes [argument](#arguments).
 - `showicon`: This sets if the window should show the icon at the top left corner of the window. Takes [argument](#arguments).
 - `showintaskbar`: This sets if the window should show the icon in the taskbar. Takes [argument](#arguments).
-- `icon`: This is the icon of the window. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
+- `icon`: This is the icon of the window. It takes in a file URL. If the URL is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
 - `state`: This sets the state of the window, `maximized`, `minimized`, or `normal`.
-- `type`: This sets the type of window it it, 
+- `type`: This sets the type of window, 
   - `none`: no top bar and can't move or resize
   - `fixed3d`: has a slight 3D look on border. Can't resize
   - `fixeddialog`: makes user unable to click any other window in the program until the window closes. Can't resize
@@ -485,16 +485,65 @@ The Question Mark Syntax uses `?(condition)?` to get an argument. Inside these p
 
 ### Condition Syntax
 
-A condition is when multiple values are compared. The conditional characters can be used `=` (equal), `>` (greater than), `<` (less than), or `!` (not). A combination can be used, `>=` which is greater than or equal to. To add multiple statements together, `and` (also `&`), or `or` can be used. As an example, `if x > 10 or y > 10` will return true if `x` or `y` are greater than 10. Another example, `if x <= 0 and x ! -5` will return true if x is less than or equal to 0 and not -5. `!` can also be used with a boolean, `if ! ruunning` will return true if `running` is false.
+A condition is when multiple values are compared. The conditional characters can be used `=` (equal), `>` (greater than), `<` (less than), or `!` (not). A combination can be used, `>=` which is greater than or equal to. To add multiple statements together, `and` (also `&`), or `or` can be used. As an example, `if x > 10 or y > 10` will return true if `x` or `y` are greater than 10. Another example, `if x <= 0 and x ! -5` will return true if x is less than or equal to 0 and not -5. `!` can also be used with a boolean, `if ! running` will return true if `running` is false.
 
 ## Output Characters
 
 Output characters is a special syntax to output value from a line of code that allows it. [Input](#input), [file](#file), [intersects](#intersects) all give an output. There are 3 ways to get the output.
 - `code => var`: `=>` this will goes after the line of code and will create a variable with the output. `file read ~/file.txt => contents`, in this example a file is read and the contents is outputted to new variable named `contents`.
-- `code : var`: `:` this will goes after the line of code and will set the coorosponding variable to the output. `intersects ob_1 ob_2 : collision`, in this example, the code will check if `ob_1` and `ob_2` intersect. It will output the valu to a preexisting variable named `collision`.
+- `code : var`: `:` this will goes after the line of code and will set the corresponding variable to the output. `intersects ob_1 ob_2 : collision`, in this example, the code will check if `ob_1` and `ob_2` intersect. It will output the value to a preexisting variable named `collision`.
 - `var : code`: `:` this will goes before the line of code and will set the variable to the output. `var keys : input key`, in this example, the code will get the keyboard input and set the value to the variable `keys`. This can also go to a preexisting variable, `Left : input key Left`.
 
+## Comments
+
+Comments are apart of the code that doesn't run. It is started with `//` and the rest of that line is excluded from bing executed. Here is an example, `print Hello World // This outputs to the console 'Hello World' and doesn't output anything after the '//'`.
+
+## Code Seperation
+
+Each line of code is seperated by a newline, or the pipe character `|`. Here is an example, 
+```
+var text Hello World | print 'txt'
+```
+
 ## Special Characters
+
+A special character is a set of characters that output a different character. This can be used in any text input part of code. For example, `var text Hello,\nJohn Doe`. In this example, `\n` outputs as new line. Therefore, `text` outputs as:
+```
+Hello,
+John Doe
+```
+Here is the list of special characters.
+- `\!`: Value is nothing ('')
+  - `btn text:\!`: This sets a control named `btn` text to nothing.
+- `\n`: Value of newline
+  - `print Hello\nWorld!`: 
+- `\_`: Value of space (' ')
+  - `file write Hello\_Y'all C:\path.txt`: 
+- `~\` or `~/`: Uses local path
+  - `file play ~\file.ezcode`: 
+- `\;`: Value of colon (':')
+  - `if \; = whatever : `: 
+- `\=`: Value of equal sign ('=')
+  - `if \= = whatever : `: 
+- `\c`: Value of comma (',')
+  - `label name text:Hi\c everybody!`: 
+- `\e`: Value of exclamation mark ('!')
+  - `if \! ! whatever : `: 
+- `\$`: Value of pipe ('|')
+  - `print Agency | Thing`: 
+- `\&`: Value of semicolon (';')
+  - `shape name bg:[name\;red;50;50]`: 
+- `\-`: Returns a value with the '\-' taking out the character before it
+  - `var val h3 | val = 'val'\- `: 
+- `\"`: Value of single quote (''')
+  - `var val hello | print \"'hello'\"`: 
+
+### Other Text Modifiers
+
+- `\(` and `)\`: Solves equation inside of the backslashed parenthesis
+  - `print Value = \(10 + 10)\ // outputs 'Value = 20'`: 
+- `'variable'`: writes out the value of the variable
+  - `var val Hello | print 'val' World!`: 
 
 ## System and References
 
