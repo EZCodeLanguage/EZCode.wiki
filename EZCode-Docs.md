@@ -10,7 +10,7 @@
 - [Comments](#comments)
 - [Code Seperation](#code-seperation)
 - [Special Characters](#special-characters)
-- [System and References](#system-and-reference)
+- [System and References](#system-and-references)
 
 </details>
 
