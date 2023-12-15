@@ -7,6 +7,8 @@
 - [Properties](#properties)
 - [Arguments](#arguments)
 - [Output Characters](#output-characters)
+- [Comments](#comments)
+- [Code Seperation](#code-seperation)
 - [Special Characters](#special-characters)
 - [System and References](#system-and-reference)
 
@@ -230,6 +232,7 @@ loop 100 {
     number + 1
 }
 ```
+There can only be one `:` for the line containing the if statement. An error will occur because it won't find where the argument ends and the code begins. 
 
 To extend the argument to have more than one condition is can be done with the `and` (also `&`) and `or` keywords. An example `if a = 1 & b = 2 : ` This statement will be true only if `a` is equal to one and `b` is equal to two. See [Conditional Syntax](#condition-syntax). If an if statement is true, then it will run the code after the `:`, whether it be right after it, the next line, in a couple lines, or if the code is in brackets (`{`, `}`). if wanted, the opening bracket does not need to be right after the colon, but can be on the proceeding lines.
 
@@ -380,6 +383,7 @@ text = Hello World
 var Up 0
 Up : input key up
 ```
+To be specific, `+` (adds to end of text), `-` (subtracts characters from end of text. For example: `txt - 5` this removes the last 5 characters from `txt`), and `=` (sets text) can be used for text and `-`, `+`, `=`, `*, and `/` can be used for numbers.
 
 ### Window
 
@@ -513,37 +517,41 @@ Hello,
 John Doe
 ```
 Here is the list of special characters.
-- `\!`: Value is nothing ('')
+- `\!`: Value is nothing ''
   - `btn text:\!`: This sets a control named `btn` text to nothing.
 - `\n`: Value of newline
-  - `print Hello\nWorld!`: 
-- `\_`: Value of space (' ')
-  - `file write Hello\_Y'all C:\path.txt`: 
+  - `print Hello\nWorld!`: This outputs to the console:
+      - ```
+        Hello
+        World!
+        ```
+- `\_`: Value of space 1' '
+  - `file write Hello\_World C:\path.txt`: This writes `Hello World` to a file.
 - `~\` or `~/`: Uses local path
-  - `file play ~\file.ezcode`: 
-- `\;`: Value of colon (':')
-  - `if \; = whatever : `: 
-- `\=`: Value of equal sign ('=')
-  - `if \= = whatever : `: 
-- `\c`: Value of comma (',')
-  - `label name text:Hi\c everybody!`: 
-- `\e`: Value of exclamation mark ('!')
-  - `if \! ! whatever : `: 
-- `\$`: Value of pipe ('|')
-  - `print Agency | Thing`: 
-- `\&`: Value of semicolon (';')
-  - `shape name bg:[name\;red;50;50]`: 
+  - `file play ~\file.ezcode`: This is used for local paths for the current file being played.
+- `\;`: Value of colon ':'
+  - `if \; = whatever : `: The `\;` is changed to a `:` and is allowed by the if statement (only 1 colon for the line of an if statement).
+- `\q`: Value of equal sign '='
+  - `var txt a\_\q\_b `: The `\q` is changed to `=`. Althogh `var txt a = b` could also output the same thing.
+- `\c`: Value of comma ','
+  - `label name text:Hi\c everybody!`: This creates a label and sets its text to `Hi, everybody!` and doesn't mess up the the properties by using a comma.
+- `\e`: Value of exclamation mark '!'
+  - `var name \e`:  The `\e` is changed to `!`. Althogh `var name !` could also output the same thing.
+- `\$`: Value of pipe '|'
+  - `print Agency \$ Thing`: This outputs `Agency | Thing` without causing an error of there be a pipe `|` character seperating the lines of code.
+- `\&`: Value of semicolon ';'
+  - `var semi \&`: The `\&` is changed to `;`. Althogh `var semi ;` could also output the same thing.
 - `\-`: Returns a value with the '\-' taking out the character before it
-  - `var val h3 | val = 'val'\- `: 
-- `\"`: Value of single quote (''')
-  - `var val hello | print \"'hello'\"`: 
+  - `var val h3 | val = 'val'\- `: This will output `h` by subtracting the last character from `h3`.
+- `\"`: Value of single quote '''
+  - `var val hello | print \"'val'\"`: This will output `'hello'`.
 
 ### Other Text Modifiers
 
 - `\(` and `)\`: Solves equation inside of the backslashed parenthesis
-  - `print Value = \(10 + 10)\ // outputs 'Value = 20'`: 
+  - `print Value = 10 + 10 = \10 + 10\ Hurray! // outputs 'Value = 10 + 10 = 20 Hurray!'`: This can be put inside of text to have an equation made withen the text.
 - `'variable'`: writes out the value of the variable
-  - `var val Hello | print 'val' World!`: 
+  - `var val Hello | print 'val' World!`: This gets a variable inside of text input.
 
 ## System and References
 
