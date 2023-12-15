@@ -555,7 +555,77 @@ Here is the list of special characters.
 
 ## System and References
 
+References are values that can be referenced by the code. The syntax is `owner:valName`. Examples of this being used:
+```
+print Hello, system:machine:username
+```
+This will output Hello, <USER_NAME>. If your Window's User Name was, `jbrosdev`, then it would output `Hello, jbrosdev`.
+```
+shape s x:50, y:50
+print X = s:x
+```
+The creates a shape and prints its X value.
+
 ### System References
+
+Here is a tree graph made from all of the system values. Use the path as reference and join each with a `:`. For example, if trying to get to time's `utcnow`, get the path and use a colon inbetween each directory, `system:time:utcnow`.
+- `system`: 
+
+  - `time`: if just `system:time`, then it is routed to `system:time:now`
+  - <details>
+      <summary><code>time</code></summary>
+
+      - `today`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets date and then 12:00:00 AM (Start of the day).
+      - `now`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets date and time.
+      - `utcnow`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets UTC (Coordinated Universal) Date and Time.
+      - `unixepoch`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets the Unixepoch (January 1st, 1970 `1/1/1970 12:00:00 AM`).
+      - `hour24`: `HH` Gets the current hour (24 hour system).
+      - `hour`: `HH AM/PM` Gets the current hout (12 hour system).
+      - `minute`: 
+      - `second`: 
+      - `milisecond`: 
+      - `nownormal`: 
+      - `now24`: 
+      - `date`: 
+      - `datedash`: 
+      - `month`: 
+      - `monthnumber`: 
+      - `day`: 
+  </details>
+
+  - `random`: 
+  - <details>
+      <summary><code>random</code></summary>
+
+      - `single`: 
+  </details>
+  
+  - <details>
+      <summary><code>machine</code></summary>
+
+      - `machinename`: 
+      - `osversion`: 
+      - `is64bitoperatingsystem`: 
+      - `username`: 
+      - `workingset`: 
+      - `hasshutdownstarted`: 
+  </details>
+
+  - `isnumber`: 
+
+  - `currentfile`: 
+
+  - `currentplaydirectory`: 
+
+  - `space`: 
+
+  - `newline`: 
+
+  - `pipe`: 
+
+  - `nothing`: 
+</details>
+
 
 ### Control References
 
