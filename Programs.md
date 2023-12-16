@@ -28,7 +28,7 @@ The visual Output is where any controls (shapes, labels, buttons, or textboxes) 
 
 ### **Console**
 
-This is where any errors show or where the [`print`](EZCode-Docs#print) outputs to. It also contains an input below it withe a clear and send button. The clear button clears the console. The send button will send the text to the program and can be picked up by the [`input console`](ezcode-docs#input) keyword.
+This is where any errors show or where the [`print`](EZCode-Docs#print) outputs to. It also contains an input below it withe a clear and send button. The clear button clears the console. The send button will send the text to the program and can be picked up by [`input console`](ezcode-docs#input).
 
 # SLN Builder
 
