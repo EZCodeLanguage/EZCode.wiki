@@ -26,6 +26,7 @@
 - [Destroy](#destroy)
 - [Else](#else)
 - [EndMethod](#endmethod)
+- [Event](#event)
 - [File](#file)
 - [Global](#global)
 - [Group](#group)
@@ -38,8 +39,9 @@
 - [MessageBox](#messagebox)
 - [Method](#method)
 - [Print](#print)
-- [Stop](#stop)
+- [Shape](#shape)
 - [Sound](#sound)
+- [Stop](#shape)
 - [Textbox](#textbox)
 - [Variable](#variable)
 - [Window](#window)
@@ -104,6 +106,11 @@ else : {
 }
 ```
 This code will skip over the `if` and go straight to the `else` because the if statement's argument is false.
+
+
+### EndMethod
+
+`endmethod` is what ends a [method](#method). If there is no `endmethod` to a `method`, then the program will not run and will give an error. 
 
 ### Event
 
@@ -318,6 +325,83 @@ The code above loops through a list and prints the list's values.
 
 The `messagebox` keyword is used to display a message to the user through a Window's popup message. The syntax is simple, `messagebox` title text`.
 
+### Method
+
+A method is code that can be called from anywhere in the program. Its syntax is as follows, `method name` or `method name : values`. It needs [`endmethod`](#endmethod) to end the method. If there is no [endmethod](#endmethod), then the program will give an error and will not run. Here is an example,
+```
+method start
+
+    //code...
+
+endmethod
+```
+If there is one method in the program, then all code needs to be in methods. The startup method is the first method in the startup file. It is usually named `start`, but it could be anything. 
+
+The way methods with values work is it takes values and there default value, `method name : val1:defaultVal, val2:defaultVal`. A method will also return the variables given into the method. Here is an example of a method with values,
+```
+method start
+
+var Value 10
+
+Clamp : Value, 0, 5
+
+// value is now equal to 5. It got clamped between 0 and 5.
+
+endmethod
+
+method Clamp : value:0, min:0:, max:0
+
+    if value < min : value = min
+    if value > max : value = max
+
+endmethod
+```
+In this example, the `Clamp` method takes 3 values, `value`, `min`, and `max`. When it is called, the variable `Value` is put into the method. The method can change any variable put into it. So `Value` will then be set to `5` becaue it was `10` and was clamped between `0` and `5`.
+
+A method without values can be called like this,
+```
+method start
+    ExampleMethod
+endmethod
+
+method ExampleMethod
+    // code...
+endmethod
+```
+
+here are the various ways to call a method:
+- `methodName` This will call a method that has not input values.
+- `methodName : val_1, val_2` This will input the values into a method. The inputted value can be a variable or any value. If it is a variable, the variable can be manipulated by the method like in the `Clamp` example above.
+- `methodName => var_1, var_2` This will create variables from the method. This is why the method has default values.
+
+---
+
+Here is a great example of methods being used:
+```
+method start
+    global var running true
+    loop running {
+        await 10
+        INPUTS => left, right, up, down, space
+        if space : Jump
+    }
+endmethod
+
+method INPUTS : l, r, u, d, space
+    l : input key Left
+    r : input key right
+    u : input key up
+    d : input key down
+    space : input key space
+    var quit : input key escape
+    if quit : running = false
+endmethod
+
+method Jump
+    // Handle Jumping
+endmethod
+```
+
 ### Print
 
 The `print` keyword has the simple function of printing values to the console. The syntax is simple, `print text...`. Here is a simple example.
@@ -325,27 +409,6 @@ The `print` keyword has the simple function of printing values to the console. T
 var name John Doe
 print Hello, `name`
 ```
-
-### Stop
-
-The `stop` keyword is used to stop a file, method, or entire EZCode program. 
-
-- `stop all`: This stops the entire EZCode program.
-- `stop return`: This will stop the current method or file that was being played from another file or method.
-
-Here is an example of `stop return`:
-```
-method Start
-Next
-print end
-endmethod
-
-method Next
-stop return
-print next
-endmethod
-```
-This will stop the method before it prints `next` while still printing `end` in the first method.
 
 ### Shape
 
@@ -367,6 +430,27 @@ The `sound` keyword is used to create an instance of a sound player. Here is the
 - `sound name playloop`: Plays the sound in a loop
 - `sound name stop`: Stops the sound
 - `sound name destroy`: Destroys the sound completely
+
+### Stop
+
+The `stop` keyword is used to stop a file, method, or entire EZCode program. 
+
+- `stop all`: This stops the entire EZCode program.
+- `stop return`: This will stop the current method or file that was being played from another file or method.
+
+Here is an example of `stop return`:
+```
+method Start
+    Next
+    print end
+endmethod
+
+method Next
+    stop return
+    print next
+endmethod
+```
+This will stop the method before it prints `next` while still printing `end` in the first method.
 
 ### Textbox
 
