@@ -341,12 +341,12 @@ The way methods with values work is it takes values and there default value, `me
 ```
 method start
 
-var Value 10
-
-Clamp : Value, 0, 5
-
-// value is now equal to 5. It got clamped between 0 and 5.
-
+    var Value 10
+    
+    Clamp : Value, 0, 5
+    
+    // value is now equal to 5. It got clamped between 0 and 5.
+    
 endmethod
 
 method Clamp : value:0, min:0:, max:0
