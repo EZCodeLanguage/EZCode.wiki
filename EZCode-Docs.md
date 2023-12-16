@@ -566,32 +566,6 @@ print X = s:x
 ```
 The creates a shape and prints its X value.
 
-## System and References
-
-References are values that can be referenced by the code. The syntax is `owner:valName`. Examples of this being used:
-```
-print Hello, system:machine:username
-```
-This will output Hello, <USER_NAME>. If your Window's User Name was, `jbrosdev`, then it would output `Hello, jbrosdev`.
-```
-shape s x:50, y:50
-print X = s:x
-```
-The creates a shape and prints its X value.
-
-## System and References
-
-References are values that can be referenced by the code. The syntax is `owner:valName`. Examples of this being used:
-```
-print Hello, system:machine:username
-```
-This will output Hello, <USER_NAME>. If your Window's User Name was, `jbrosdev`, then it would output `Hello, jbrosdev`.
-```
-shape s x:50, y:50
-print X = s:x
-```
-The creates a shape and prints its X value.
-
 ### System References
 
 Here is a tree graph made from all of the system values. Use the path as reference and join each with a `:`. For example, if trying to get to time's `utcnow`, get the path and use a colon inbetween each directory, `system:time:utcnow`.
