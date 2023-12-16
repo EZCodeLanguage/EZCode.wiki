@@ -413,7 +413,7 @@ Properties are the different values a control or window has. Properties are sepa
 - `focus`: This is used to set the control as the focus control. Takes [argument](#arguments).
 - `readonly`: This is used only for [textboxes](#textbox). It will make the user unable to change the text of the textbox. Takes [argument](#arguments).
 - `enable`: This will enable or unenable the control. Takes [argument](#arguments).
-- `font`: This is used to change the font of the control. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
+- `font`: This is used to change the font of the control. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, or `strikeout`.
   - `label name text:Hello World, font:[Consolas;15;Bold]`
 - `point` or `points`: This is only used for [shapes](#shape). It is for setting custom points of the shape. The syntax is as follows: `points:[(0*0);(50*0);(50*50)]`. The whole thing is inside `[ ]`. Each point is separated by `;`. Each position is separated by `*`. The example shown creates a right triangle with the points (0, 0), (50, 0), and (50, 50).
 - `autosize` or `auto`: This is used with the text property. It sets the control's size to match the size of the text. Takes [argument](#arguments).
@@ -436,7 +436,7 @@ Properties are the different values a control or window has. Properties are sepa
 
 - `focus`: This is used to set the window as the focus window. Takes [argument](#arguments).
 - `enable`: This will enable or unenable the window. Takes [argument](#arguments).
-- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Type]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Type` is like `bold`, `regular`, `underline`, or `strikeout`.
+- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, or `strikeout`.
 - `autosize` or `auto`: This sets the window's size to match the controls within it. Takes [argument](#arguments).
 - `text` or `t`: The text the window shows. Takes any text.
 - `x`: The x position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
@@ -566,13 +566,39 @@ print X = s:x
 ```
 The creates a shape and prints its X value.
 
+## System and References
+
+References are values that can be referenced by the code. The syntax is `owner:valName`. Examples of this being used:
+```
+print Hello, system:machine:username
+```
+This will output Hello, <USER_NAME>. If your Window's User Name was, `jbrosdev`, then it would output `Hello, jbrosdev`.
+```
+shape s x:50, y:50
+print X = s:x
+```
+The creates a shape and prints its X value.
+
+## System and References
+
+References are values that can be referenced by the code. The syntax is `owner:valName`. Examples of this being used:
+```
+print Hello, system:machine:username
+```
+This will output Hello, <USER_NAME>. If your Window's User Name was, `jbrosdev`, then it would output `Hello, jbrosdev`.
+```
+shape s x:50, y:50
+print X = s:x
+```
+The creates a shape and prints its X value.
+
 ### System References
 
 Here is a tree graph made from all of the system values. Use the path as reference and join each with a `:`. For example, if trying to get to time's `utcnow`, get the path and use a colon inbetween each directory, `system:time:utcnow`.
 - `system`: 
 
   - `time`: if just `system:time`, then it is routed to `system:time:now`
-  - <details>
+  - <details open>
       <summary><code>time</code></summary>
 
       - `today`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets date and then 12:00:00 AM (Start of the day).
@@ -580,58 +606,132 @@ Here is a tree graph made from all of the system values. Use the path as referen
       - `utcnow`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets UTC (Coordinated Universal) Date and Time.
       - `unixepoch`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets the Unixepoch (January 1st, 1970 `1/1/1970 12:00:00 AM`).
       - `hour24`: `HH` Gets the current hour (24 hour system).
-      - `hour`: `HH AM/PM` Gets the current hout (12 hour system).
-      - `minute`: 
-      - `second`: 
-      - `milisecond`: 
-      - `nownormal`: 
-      - `now24`: 
-      - `date`: 
-      - `datedash`: 
-      - `month`: 
-      - `monthnumber`: 
-      - `day`: 
+      - `hour`: `H AM/PM` Gets the current hout (12 hour system).
+      - `minute`: `00` Gets the current minute.
+      - `second`: `00` Gets the current second.
+      - `milisecond`: `000` Gets the current milisecond
+      - `nownormal`: `MM/DD/YYYY HH:MM AM/PM` Gets date and time (not miliseconds).
+      - `now24`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets date and time with 24 hours system.
+      - `date`: `MM/DD/YYYY` Gets the current date.
+      - `datedash`: `MM-DD-YYYY` Gets the current day.
+      - `month`: `MMMM` Gets the current month (name).
+      - `monthnumber`: `MM` Gets the current month (number).
+      - `day`: `DD` Gets the current day (number).
+      - `dayname`: `DD` Gets the current day (name).
   </details>
 
-  - `random`: 
-  - <details>
+  - `random`: Gets a random number between the next two numbers given, `system:random:0:10`. This will give a number between 0 and 10.
+  - <details open>
       <summary><code>random</code></summary>
 
-      - `single`: 
+      - `single`: Gets a random decimal between 0 and 1.
   </details>
   
-  - <details>
+  - <details open>
       <summary><code>machine</code></summary>
 
-      - `machinename`: 
-      - `osversion`: 
-      - `is64bitoperatingsystem`: 
-      - `username`: 
-      - `workingset`: 
-      - `hasshutdownstarted`: 
+      - `machinename`: Gets the computer's name.
+      - `osversion`: Gets the operating system's name and version
+      - `is64bitoperatingsystem`: Gets if the machine is a 64 bit operating system.
+      - `username`: Gets the User's Username.
+      - `workingset`: Gets the machine's working set.
+      - `hasshutdownstarted`: Gets if the machine has started shutting down.
   </details>
 
-  - `isnumber`: 
+  - `isnumber`: Returns 1 or 0 if the input given is a number, `system:isnumber:inputvalue`.
+    - ```
+      print Input a number!
+      var consoleInput : input console
+      var isNumber system:isnumber:consoleInput
+      ```
 
-  - `currentfile`: 
+  - `currentfile`: Returns the current file path that is being played. If the file is unkown, returns empty.
 
-  - `currentplaydirectory`: 
+  - `currentplaydirectory`: Returns the current path of the executable file that is playing the EZCode.
 
-  - `space`: 
+  - `space`: Returns a space character. Same as `\_` (see [Special Characters](#special-characters))
 
-  - `newline`: 
+  - `newline`: Returns a new line. Same as `\n` (see [Special Characters](#special-characters))
 
-  - `pipe`: 
+  - `pipe`: Returns a pipe character. Same as `\$` (see [Special Characters](#special-characters))
 
-  - `nothing`: 
+  - `nothing`: Returns nothing. Same as `\!` (see [Special Characters](#special-characters))
 </details>
-
 
 ### Control References
 
+These are the list of all of the property references for controls `controlName:propertyReference`. 
+
+- `id`: Returns the control's ID.
+- `x`: Returns the control's X position.
+- `y`: Returns the control's Y position.
+- `w` or `width`: Returns the control's width.
+- `h` or `height`: Returns the control's height.
+- `backcolor`, `bc`, or `bg`: Returns the control's backcolor. Formatted as `R, G, B`.
+- `backcolor-r` or `bcr`: Returns the control's red value backcolor.
+- `backcolor-g` or `bcg`: Returns the control's green value backcolor.
+- `backcolor-b` or `bcb`: Returns the control's blue value backcolor.
+- `t` or `text`: Returns the control's text.
+- `forecolor`, `fg`, or `fc`: Returns the control's forecolor. Formatted as `R, G, B`.
+- `forecolor-r` or `fcr`: Returns the control's red value forecolor.
+- `forecolor-g` or `fcg`: Returns the control's green value forecolor.
+- `forecolor-b` or `fcb`: Returns the control's blue value forecolor.
+- `click`: If the control is a button, it will return if it is currently being clicked.
+- `font`: Returns the control's font. Formatted as `Font_Name, Font_Size, Font_Style`. Example, `Arial, 12, Bold`.
+- `fontname`: Returns the control's font name.
+- `fontsize`: Returns the control's font size.
+- `fontstyle`: Returns the control's font style.
+- `point` or `points`: If the control is a shape, it returns the custom points set for the control. Formatted as `{X=X_point1, Y=Y_point1}, {X=X_point2, Y=Y_point2}, etc...`.
+- `auto` or `autosize`: Returns the control's auto size property.
+- `multi` or `multiline`: If the control is a textbox, it will return the multiline property.
+- `wrap` or `wordwrap`: If the control is a textbox, it will return the wordwrap property.
+- `vertical` or `verticalscrollbar`: If the control is a textbox, it will return the horizantal scrollbar property.
+- `horizantal` or `horizantalscrollbar`: If the control is a textbox, it will return the vertical scrollbar property.
+- `p`: or `poly`: If the control is a shape, it returns the polygon count.
+- `z` or `zindex`: Returns the control's Z index. The Z index is the order what controls are over others. When using the [`bringto`](#bringto) property, this can be effected, as well as when creating a control.
+- `focused`: Returns if the control is focused.
+- `enabled`: Returns if the control is enabled.
+- `readonly`: If the control is a textbox, it will return the readonly property.
+- `image`: Returns the control's Background image's file path.
+- `imagelayout`: Returns the control's image layout.
+
 ### Window References
 
-# Not finished
+These are the list of all of the property references for windows `windowName:propertyReference`. 
 
-*Still working on the docs... please use the README.md in the main repository for any information. If further assistance is needed, please put it in the discussion board*
-***
+- `id`: Returns the window's ID.
+- `x`: Returns the window's X position.
+- `y`: Returns the window's Y position.
+- `w` or `width`: Returns the window's width.
+- `h` or `height`: Returns the window's height.
+- `backcolor`, `bc`, or `bg`: Returns the window's backcolor. Formatted as `R, G, B`.
+- `backcolor-r` or `bcr`: Returns the window's red value backcolor.
+- `backcolor-g` or `bcg`: Returns the window's green value backcolor.
+- `backcolor-b` or `bcb`: Returns the window's blue value backcolor.
+- `t` or `text`: Returns the window's text.
+- `forecolor`, `fg`, or `fc`: Returns the window's default forecolor. Formatted as `R, G, B`.
+- `forecolor-r` or `fcr`: Returns the window's red value for the defaul forecolor.
+- `forecolor-g` or `fcg`: Returns the window's for the defaul forecolor.
+- `forecolor-b` or `fcb`: Returns the window's for the defaul forecolor.
+- `font`: Returns the window's default font. Formatted as `Font_Name, Font_Size, Font_Style`. Example, `Arial, 12, Bold`.
+- `fontname`: Returns the window's default font name.
+- `fontsize`: Returns the window's default font size.
+- `fontstyle`: Returns the window's default font style.
+- `auto` or `autosize`: Returns the window's auto size property.
+- `focused`: Returns if the window is focused.
+- `enabled`: Returns if the window is enabled.
+- `image`: Returns the window's Background image's file path.
+- `imagelayout`: Returns the window's image layout.
+- `minimizebox`: Returns if the window's minimize box is enabled.
+- `maximizebox`: Returns if the window's maximize box is enabled.
+- `showicon`: Returns if the window shows its icon in te top left corner.
+- `showintaskbar`: Returns if the window shows its icon in the taskbar.
+- `icon`: Returns the window's icon as a path.
+- `state`: Returns the windows state.
+- `startposition`: Returns the windows default start position.
+- `type`: Returns the windows type.
+- `maxwidth`: Returns the max width of the window.
+- `maxheight`: Returns the max height of the window.
+- `minwidth`: Returns the minumum width of the window.
+- `minheight`: Returns the minumum height of the window.
+- `opacity`: Returns the opacity value of the window.
