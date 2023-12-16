@@ -25,6 +25,7 @@
 - [Clear](#clear)
 - [Destroy](#destroy)
 - [Else](#else)
+- [EndMethod](#endmethod)
 - [File](#file)
 - [Global](#global)
 - [Group](#group)
