@@ -86,7 +86,7 @@ The `include` property includes files into the program. It takes a full or local
 
 ### Is Visual
 
-The `isvisual` proprety will tell the program that the code uses the visual output.
+The `isvisual` proprety will tell the program that the code uses the [visual-output](Programs#visual-output).
 
 Default = "False"
 
@@ -147,18 +147,18 @@ Here is an example of a program that contains [windows](ezcode-docs#window).
 name:"Hello World Test"
 window:"true"
 icon:"~/icon.ico"
-startup:"~\Main.ezcode"
+startup:"~/Main.ezcode"
 include:"all"
 ```
 
-Here is an example of a program that uses the visual output.
+Here is an example of a program that uses the [visual-output](Programs#visual-output).
 ```
 name:"Visual Test"
 isvisual:"true"
 startup:"~\Main.ezcode"
 ```
 
-Here is an example of a program that just uses the console.
+Here is an example of a program that just uses the [console](Programs#console).
 ```
 name:"Console Test"
 startup:"~\Main.ezcode"
