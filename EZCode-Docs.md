@@ -35,6 +35,7 @@
 - [list](#list)
 - [Loop](#loop)
 - [MessageBox](#messagebox)
+- [Method](#method)
 - [Print](#print)
 - [Stop](#stop)
 - [Sound](#sound)
