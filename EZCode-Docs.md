@@ -324,6 +324,27 @@ var name John Doe
 print Hello, `name`
 ```
 
+### Stop
+
+The `stop` keyword is used to stop a file, method, or entire EZCode program. 
+
+- `stop all`: This stops the entire EZCode program.
+- `stop return`: This will stop the current method or file that was being played from another file or method.
+
+Here is an example of `stop return`:
+```
+method Start
+Next
+print end
+endmethod
+
+method Next
+stop return
+print next
+endmethod
+```
+This will stop the method before it prints `next` while still printing `end` in the first method.
+
 ### Shape
 
 The `shape` keyword is used to create a shape. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `shape name` or `shape name properties`. The default values for the properties are as follows. `backcolor:[0;0;0]`, `x:0`, `y:0`, `width:50`, and `height:50`.
