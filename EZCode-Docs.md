@@ -72,7 +72,7 @@ A common use of the `bringto` keyword is to make sure the control added is sent 
 
 ### Button
 
-The `button` keyword is used to create a button. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `button name` or `button name properties`. The default values for the properties are as follows. `backcolor:[255;255;255]`, `x:0`, `y:0`, `width:75`, and `height:25`.
+The `button` keyword is used to create a button. It will create it to the [visual output](Programs#visual-output) or create an instance that can be displayed to a window. The syntax is relatively simple, `button name` or `button name properties`. The default values for the properties are as follows. `backcolor:[255;255;255]`, `x:0`, `y:0`, `width:75`, and `height:25`.
 ```
 button btn1                                 // create a button with default values
 button btn2 x:50, y:50, text:Press Me!      // create a button with custom values
@@ -83,14 +83,14 @@ See [Properties](#properties) for more details on property values.
 
 ### Clear
 
-The `clear` keyword is used to clear the console. It can be used by itself, or have an [argument](#arguments) after it `clear argument`.
+The `clear` keyword is used to clear the [visual output](Programs#console). It can be used by itself, or have an [argument](#arguments) after it `clear argument`.
 ```
 print Input Your Name
-var _input : input console
+var _input : input [visual output](Programs#console)
 clear
 print Welcome, `_input`
 ```
-This code will ask for the name of the user, clears the console, and then welcomes the user. This is an ordinary use of the keyword `clear`.
+This code will ask for the name of the user, clears the [visual output](Programs#console), and then welcomes the user. This is an ordinary use of the keyword `clear`.
 
 ### Destroy
 
@@ -169,17 +169,17 @@ The `file` keyword is used to manipulate files. There is `read`, `write`, `valid
   - `file write This\_is\_a\_test\_file C:/file.txt => result`: Outputs a boolean if writing was successful
 - `file validpath text_or_var`: This returns a boolean if the inputted text could be a valid file.
   - ```
-    var inputted_file : input console
+    var inputted_file : input [visual output](Programs#console)
     file validpath inputted_file => valid
     if valid : print Valid Path!
     else : print Invalid Path ):
     ```
 - `file play filepath`: This plays a file using EZCode.
   - `file play ~/code.ezcode`: Plays the file in the program
-  - `file play ~/code.ezcde => results`: This outputs the console of the file into a variable`
+  - `file play ~/code.ezcde => results`: This outputs the [visual output](Programs#console) of the file into a variable`
 - `file playproj filepath`: This plays a EZProj file
   - `file playproj ~/Project.ezproj`: Plays the project in the program
-  - `file playproj ~/Project.ezproj => result` This outputs the console of the file into a variable
+  - `file playproj ~/Project.ezproj => result` This outputs the [visual output](Programs#console) of the file into a variable
 - `file create filepath`: This creates a file and outputs a boolean if successful
   - `file create file.txt`: Creates the file
   - `file create file.txt => result` Creates the file and outputs boolean if successful
@@ -248,8 +248,8 @@ To extend the argument to have more than one condition is can be done with the `
 ### Input
 
 The `input` keyword is used for getting inputs from the computer. This keyword outputs its value using output characters ( See [Output Characters](#output-characters)). The syntax is as follows.
-- `input console`: waits for the user to input into the console.
-    - `input console => var_input`: `var_input` is equal to what the user inputted into the console.
+- `input [visual output](Programs#console)`: waits for the user to input into the [visual output](Programs#console).
+    - `input [visual output](Programs#console) => var_input`: `var_input` is equal to what the user inputted into the [visual output](Programs#console).
 - `input key`: returns all of the Keys being pressed as text.
     - `input key => keys`: `keys` is equal to all of the keys being pressed separated by `, `. As an example, if 'A' and 'B' were being pressed at the same time, then the output would be `A, B`. 
 - `input key keyName`: returns a boolean if the key is being pressed.
@@ -275,7 +275,7 @@ intersects obj1 obj2 => touching
 
 ### Label
 
-The `label` keyword is used to create a label. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `label name` or `label name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `backcolor:[255;255;255]`, and `autosize:true`.
+The `label` keyword is used to create a label. It will create it to the [visual output](Programs#visual-output) or create an instance that can be displayed to a window. The syntax is relatively simple, `label name` or `label name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `backcolor:[255;255;255]`, and `autosize:true`.
 ```
 label lb1                                 // create a label with default values
 label lb2 x:50, y:50, text:Hello World    // create a label with custom values
@@ -404,7 +404,7 @@ endmethod
 
 ### Print
 
-The `print` keyword has the simple function of printing values to the console. The syntax is simple, `print text...`. Here is a simple example.
+The `print` keyword has the simple function of printing values to the [visual output](Programs#console). The syntax is simple, `print text...`. Here is a simple example.
 ```
 var name John Doe
 print Hello, `name`
@@ -412,7 +412,7 @@ print Hello, `name`
 
 ### Shape
 
-The `shape` keyword is used to create a shape. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `shape name` or `shape name properties`. The default values for the properties are as follows. `backcolor:[0;0;0]`, `x:0`, `y:0`, `width:50`, and `height:50`.
+The `shape` keyword is used to create a shape. It will create it to the [visual output](Programs#visual-output) or create an instance that can be displayed to a window. The syntax is relatively simple, `shape name` or `shape name properties`. The default values for the properties are as follows. `backcolor:[0;0;0]`, `x:0`, `y:0`, `width:50`, and `height:50`.
 ```
 shape shp1                                 // create a shape with default values
 shape shp2 x:50, y:50                      // create a shape with custom values
@@ -454,7 +454,7 @@ This will stop the method before it prints `next` while still printing `end` in 
 
 ### Textbox
 
-The `textbox` keyword is used to create a textbox. It will create it to the visual output or create an instance that can be displayed to a window. The syntax is relatively simple, `textbox name` or `textbox name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `width:75`, `height:50`, and `backcolor:[255;255;255]`.
+The `textbox` keyword is used to create a textbox. It will create it to the [visual output](Programs#visual-output) or create an instance that can be displayed to a window. The syntax is relatively simple, `textbox name` or `textbox name properties`. The default values for the properties are as follows. `x:0`, `y:0`, `width:75`, `height:50`, and `backcolor:[255;255;255]`.
 ```
 textbox tbox1                                 // create a textbox with default values
 textbox tbox2 x:50, y:50, text:Hello World    // create a textbox with custom values
@@ -607,7 +607,7 @@ Output characters is a special syntax to output value from a line of code that a
 
 ## Comments
 
-Comments are apart of the code that doesn't run. It is started with `//` and the rest of that line is excluded from bing executed. Here is an example, `print Hello World // This outputs to the console 'Hello World' and doesn't output anything after the '//'`.
+Comments are apart of the code that doesn't run. It is started with `//` and the rest of that line is excluded from bing executed. Here is an example, `print Hello World // This outputs to the [visual output](Programs#console) 'Hello World' and doesn't output anything after the '//'`.
 
 ## Code Seperation
 
@@ -627,7 +627,7 @@ Here is the list of special characters.
 - `\!`: Value is nothing ''
   - `btn text:\!`: This sets a control named `btn` text to nothing.
 - `\n`: Value of newline
-  - `print Hello\nWorld!`: This outputs to the console:
+  - `print Hello\nWorld!`: This outputs to the [visual output](Programs#console):
       - ```
         Hello
         World!
@@ -722,8 +722,8 @@ Here is a tree graph made from all of the system values. Use the path as referen
   - `isnumber`: Returns 1 or 0 if the input given is a number, `system:isnumber:inputvalue`.
     - ```
       print Input a number!
-      var consoleInput : input console
-      var isNumber system:isnumber:consoleInput
+      var [visual output](Programs#console)Input : input [visual output](Programs#console)
+      var isNumber system:isnumber:[visual output](Programs#console)Input
       ```
 
   - `currentfile`: Returns the current file path that is being played. If the file is unkown, returns empty.
