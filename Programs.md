@@ -20,6 +20,16 @@ The Debug option (`debug:"true"`) will add another window only if the project is
 
 There are more options that will affect the way the player works, but find that in the [EZProj Syntax](EZProject-Docs).
 
+When the Player opens up, it will have two parts that may or may not be seen depending on the type of the program. One is the visual output and the other is the console.
+
+### **Visual Output**
+
+The visual Output is where any controls (shapes, labels, buttons, or textboxes) will go. The background is completely black.
+
+### **Console**
+
+This is where any errors show or where the [`print`](EZCode-Docs#print) outputs to. It also contains an input below it withe a clear and send button. The clear button clears the console. The send button will send the text to the program and can be picked up by the [`input console`](ezcode-docs#input) keyword.
+
 # SLN Builder
 
 The SLN Builder will take your _ezproj_ file and will build a Visual Studio Project for it. First it will start with converting the _ezproj_ file into EZCode. This bit of code is what is used for making the **sln** file and main **Program.cs** file:
