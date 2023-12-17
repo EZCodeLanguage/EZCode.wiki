@@ -15,7 +15,7 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 
 ## Tool Strip
 
-![Tool Strip](../../docs/Images/Tool_Strip.png)
+![Tool Strip](https://github.com/JBrosDevelopment/EZCode/tree/master/docs/Images/Tool_Strip.png)
 
 ### File
 
