@@ -84,4 +84,4 @@ Settings > Settings | Settings > Debug
 
 ### Project Settings
 
-![Project Settings(https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Project_Settings.png)
+![Project Settings](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Project_Settings.png)
