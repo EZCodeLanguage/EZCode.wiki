@@ -655,8 +655,10 @@ Here is the list of special characters.
 
 ### Other Text Modifiers
 
-- `\(` and `)\`: Solves equation inside of the backslashed parenthesis
+- `\(` and `)\`: Solves equation inside of the backslashed parenthesis. This is used for Text values
   - `print Value = 10 + 10 = \10 + 10\ Hurray! // outputs 'Value = 10 + 10 = 20 Hurray!'`: This can be put inside of text to have an equation made withen the text.
+- `(` and `)`: Solves equation inside of the parenthesis. This is used for Number values
+  - `var X (10 - 5) // X will equal to the equation from the brackets. 
 - `'variable'`: writes out the value of the variable
   - `var val Hello | print 'val' World!`: This gets a variable inside of text input.
 
