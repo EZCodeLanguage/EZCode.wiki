@@ -52,6 +52,10 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 
 ![Keyword Highlighting Textbox](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Keyword_Highlighting_Textbox.png)
 
+### Intellisense
+
+![Intellisense](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Keyword_Highlighting_Textbox.intellisense.png)
+
 ## Bottom Tab Control
 
 ### Console
