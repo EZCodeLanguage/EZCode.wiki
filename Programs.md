@@ -81,8 +81,8 @@ namespace EZPlayer_WinForms {
     }
 }";
 ```
-It then imports the EZCode Library as one of the child directories. If a version of Visual Studio is installed that has WinForms installed, then you can build the program into an Executable. If you click build in Visual Studio and it pops up an error, go to `Project > Configure Startup Project > Single starup projects` and select EZPlayer-WinForms. If this error occurs, it is because it is trying to build the EZCode Library not the desired program.
+It then imports the EZCode Library as one of the child directories. If a version of Visual Studio is installed that has WinForms installed, then you can build the program into an Executable. **If you click build in Visual Studio and it pops up an error**, go to `Project > Configure Startup Project > Single starup projects` and select EZPlayer-WinForms. If this error occurs, it is because it is trying to build the EZCode Library not the desired program.
 
 # EZ IDE
 
-This program is still in development... [docs](ide-docs)
+The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](ide-docs#debugger), [Console](#console), and [Visual Output](#visual-output) built into the IDE. It has a [project explorer](ide-docs#project-explorer), and many [settings](ide-docs#settings) to customize your experience. Go to the [IDE Docs](ide-docs) to learn more about the EZ IDE.
