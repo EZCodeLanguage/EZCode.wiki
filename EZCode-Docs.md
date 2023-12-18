@@ -709,7 +709,7 @@ print Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor 
 	ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ->
 	ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.
 ```
-This will output in one line, instead of seperate lines. It is only used if the line of code is long and it looks better to put it on multiple lines. It comines the segments and only counts as one [segment](#segment).
+This will output in one line, instead of seperate lines. It is only used if the line of code is long and it looks better to put it on multiple lines. It comines the segments and only counts as one [segment](#segments).
 
 ## System and References
 
