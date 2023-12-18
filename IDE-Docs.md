@@ -76,6 +76,8 @@ This is used to create a new project. Input the Project's directory and name. Th
 
 ![Debug](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Debug.png)
 
+- Start
+
 ### Help
 
 ![Help](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Help.png)
