@@ -4,6 +4,7 @@
 <summary><strong>Directory</strong></summary>
 
 - [Keywords](#keywords)
+- [Special Keywords](#special-keywords)
 - [Properties](#properties)
 - [Arguments](#arguments)
 - [Output Characters](#output-characters)
@@ -11,6 +12,8 @@
 - [Code Seperation](#code-seperation)
 - [Special Characters](#special-characters)
 - [System and References](#system-and-references)
+- [Segments](#segments)
+- [Errors](#errors)
 
 </details>
 
@@ -506,6 +509,39 @@ The `window` keyword is used to create a window. A window is a WinForms window. 
 See [Properties](#properties) for more information on properties
 Windows are accessible from any method. There is no `global window`.
 
+## Special Keywords
+
+Special Keywords modify the code. The are started with `#`. The `#` can be connected or seperated by a space to the keywords (`#suppress error` or `# suprress error`). Here is the list of the Spcial Keywords. 
+- [Suppress Error](#suppress-error)
+- [Create Error](#create-error)
+- [Current File](#current-file)
+- [Project Properties](#project-properties)
+
+### Suppress Error
+
+This is used to suppress an error from showing in the console. It is used at the end of the line of code that might create an error. It's syntax is simple, `# suppress error`. Here is an example.
+```
+var Number : input console
+var NewNumber (Number * 2) # suppress error
+```
+This example gets input from the console. It then tries to multiply it by 2. If an error occurs, like if `Number` is a text value, it will not create an error in the console.
+
+### Create Error
+
+This is used to create an error to the console. It can be used in its own line, or after a line of code. Here is the syntax, `# create error` or `# create error Error Text`. If no error text is supplied, it will output, `An error occured in Segment <Code_Line>`. If Error text is supplied, it will output the text exactly.
+
+### Current File
+
+This will set the current file that is being played. It is really only used in the background by the [Player](programs#ezplayer) to tell the code what file is currently being played. The syntax is simple, `# current file URL_PATH`.
+
+### Project Properties
+
+This is used to set the project properties without using an EZProj file. This is mainly used by the [Player](programs#ezplayer) to set the Project properties from the EZProj file. The syntax is, `# project properties : properties...` The properties are syntaxed like control's properties with, `propertyName:Value`. Here is an example, 
+```
+# project properties : name:Project Properties Test, isviusal:true
+```
+All the properties are the [EZProj Properties](EZProj-Docs).
+
 ## Properties
 
 Properties are the different values a control or window has. Properties are separated by commas. The value is set with colon. `shape name x:50, y:50`. 
@@ -615,6 +651,7 @@ Each line of code is seperated by a newline, or the pipe character `|`. Here is 
 ```
 var text Hello World | print 'txt'
 ```
+Go to [Segments](#segments) to learn about what counts as a segment.
 
 ## Special Characters
 
@@ -652,6 +689,8 @@ Here is the list of special characters.
   - `var val h3 | val = 'val'\- `: This will output `h` by subtracting the last character from `h3`.
 - `\"`: Value of single quote '''
   - `var val hello | print \"'val'\"`: This will output `'hello'`.
+- `\->`: Value of `->`. This is nessicary because of [Arrow Continuing Code](#arrow-continuing-code).
+  - `print value \-> 10`: This outputs `value -> 10`.
 
 ### Other Text Modifiers
 
@@ -661,6 +700,16 @@ Here is the list of special characters.
   - `var X (10 - 5) // X will equal to the equation from the brackets. 
 - `'variable'`: writes out the value of the variable
   - `var val Hello | print 'val' World!`: This gets a variable inside of text input.
+
+### Arrow Continuing Code
+
+The `->` modifier extends the line of code to the next line. It is placed at the end of the code that you want to seperate between multiple lines. Here is an Example, 
+```
+print Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ->
+	ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ->
+	ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.
+```
+This will output in one line, instead of seperate lines. It is only used if the line of code is long and it looks better to put it on multiple lines. It comines the segments and only counts as one [segment](#segment).
 
 ## System and References
 
@@ -818,3 +867,30 @@ These are the list of all of the property references for windows `windowName:pro
 - `minwidth`: Returns the minumum width of the window.
 - `minheight`: Returns the minumum height of the window.
 - `opacity`: Returns the opacity value of the window.
+
+## Segments
+
+A Segment is each "line" of code. A segment includes, a line of code, each side of a `|` (go to [Code Seperation](#code-seperation)), and [comments](#comments). It does not include an empty line, or if there is nothing in between `|`. It also doesn't include [Arrows](arrow-continuing-code) `->` that combine lines. Here is an example to explain it better.
+```
+print Segment 1
+// This is Segment 2
+
+print This is Segment 3 because the line above it is empty
+
+||||||
+
+var val Segment 4|// Segment 5
+print A lot of text. ->
+    This is the same line ->
+    as the one above.
+
+print Segment 6
+loop 10 
+{ // Segment 8
+    // Segment 9
+} // Segment 10
+```
+
+## Errors
+
+Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Repos\test.ezcode - Start : Expected only one ':' for 'if' in segment 1`. The first part of the error is the file and method. The middle is the message, and the end is the segment. This error occurs when there are multiple `:` in a [if statement](#if).
