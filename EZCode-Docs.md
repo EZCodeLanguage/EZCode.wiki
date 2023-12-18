@@ -540,7 +540,7 @@ This is used to set the project properties without using an EZProj file. This is
 ```
 # project properties : name:Project Properties Test, isviusal:true
 ```
-All the properties are the [EZProj Properties](EZProj-Docs).
+All the properties are the [EZProj Properties](EZProject-Docs).
 
 ## Properties
 
