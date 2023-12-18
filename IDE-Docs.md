@@ -93,4 +93,4 @@ Settings > Settings | Settings > Debug
 
 ## Text to Code
 
-![Text to Code](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_to_Code.png)
+![Text to Code](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_To_Code.png)
