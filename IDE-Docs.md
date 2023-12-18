@@ -11,6 +11,7 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 - [Debugging](#debugging)
 - [Settings](#settings)
 - [Project](#project)
+- [Text to Code](#text-to-code)
 </details>
 
 ## Tool Strip
@@ -89,3 +90,7 @@ Settings > Settings | Settings > Debug
 ### Project Settings
 
 ![Project Settings](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Project_Settings.png)
+
+## Text to Code
+
+![Text to Code](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_to_Code.png)
