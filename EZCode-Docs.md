@@ -870,7 +870,7 @@ These are the list of all of the property references for windows `windowName:pro
 
 ## Segments
 
-A Segment is each "line" of code. A segment includes, a line of code, each side of a `|` (go to [Code Seperation](#code-seperation)), and [comments](#comments). It does not include an empty line, or if there is nothing in between `|`. It also doesn't include [Arrows](arrow-continuing-code) `->` that combine lines. Here is an example to explain it better.
+A Segment is each "line" of code. A segment includes, a line of code, each side of a `|` (go to [Code Seperation](#code-seperation)), and [comments](#comments). It does not include an empty line, or if there is nothing in between `|`. It also doesn't include [Arrows](#arrow-continuing-code) `->` that combine lines. Here is an example to explain it better.
 ```
 print Segment 1
 // This is Segment 2
