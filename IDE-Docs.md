@@ -76,27 +76,49 @@ This is used to create a new project. Input the Project's directory and name. Th
 
 ![Debug](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Debug.png)
 
-- Start
+- Start > Debug Project: This [starts debugging](#debugging) the [current project](#current-project).
+- Start > Debug File: This [starts debugging](#debugging) the cuurent file.
+- Next Segment: This goes to the next [segment](EZCode-Docs#segments) in a [debug session](#debugging).
+- Next Breakpoint: This goes to the next [breakpoint] in the [debug session](#debugging).
+- End Debug Session: This will end a [debug session](#debugging).
+- Insert Breakpoint: This opens the [Insert Breakpoint](#insert-breakpoints) dialog.
+- All Breakpoints: This opens the [all breapoints](#breakpoints) dialog.
 
 ### Help
 
 ![Help](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Help.png)
 
+- Docs: This opens the [Docs](Ide-docs).
+- Version Textbox: This contains the current IDE version of the program.
+
 ### Current File
 
 ![Current File](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Current_File.png)
+
+This shows the current open file. 
 
 ## Project Explorer
 
 ![Project Explorer](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Project_Explorer.png)
 
+This is a Tree View that allows an easy way to access files. Its very simple and if right clicking in it, a menu appears to create a new file, rename a file, or delete a file.
+
 ## Keyword Highlighting Textbox
 
 ![Keyword Highlighting Textbox](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Keyword_Highlighting_Textbox.png)
 
+This is where the user codes. It has semantic highlighting using Regex text matching. It uses the [Fast Color TextBox](https://github.com/PavelTorgashov/FastColoredTextBox) as the textbox. To view and change the syntax highlighing, go to the `EZCode_Syntax.xml` or `EZProj_Syntax.xml` in the Executable's directory (usually `C:/Program Files/EZCode/EZ_IDE <RELEASE_NAME>/EZCode_Syntax.xml`).\
+Here is an example for comments in the `EZCode_Syntax.xml`:
+```
+<style name="Comment" color="Green" fontStyle="Regular"/>
+<rule style="Comment">//.*</rule>
+```
+
 ### Intellisense
 
 ![Intellisense](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Keyword_Highlighting_Textbox.intellisense.png)
+
+This uses the built in [Fast Color TextBox](https://github.com/PavelTorgashov/FastColoredTextBox) Intellisense. It will open with Ctrl+Space or if there are any matches. It uses the [EZCode Keywords](EZCode-Docs#keywords) along with a couple snippets for matches. It also uses the current text in the [Keyword Highlighting Textbox](#keyword-highlighting-textbox) to look for matches. It waits for so many presses before it refreshes the Intellisense matches. The amount is the [Key Presses Before Intellisense Refresh setting](#key-presses-before-intellisense-refresh).
 
 ## Bottom Tab Control
 
@@ -119,6 +141,11 @@ This is used to create a new project. Input the Project's directory and name. Th
 ## Breakpoints
 
 ![Breakpoints](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Breakpoints.png)
+
+### Insert Breakpoints
+
+![Insert Breakpoint](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Breakpoints.Insert.png)
+
 
 ## Settings
 
