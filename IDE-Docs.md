@@ -126,13 +126,27 @@ This uses the built in [Fast Color TextBox](https://github.com/PavelTorgashov/Fa
 
 ![Tab Control Console](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tab_Control.Console.png)
 
+The console tab is the tab that has the [console](programs#ez-ide) in it. It has the Console Output, Console Input, Send Button, and Clear Button.
+
 ### Visual Output
 
 ![Tab Control Visual Output](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tab_Control.Visual_Output.png)
 
+This has the [Visual Output](programs#visual-output) in this tab.
+
 ### Debugger View
 
 ![Tab Control Debugger](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tab_Control.Debug.png)
+
+The Debug tab contains the following,
+- Breakpoint View: Click the `...` in the Breakpoint[] View to open the property view of all of the current breakpoints.
+- Controls View: Click the `...` in the Controls[] View to open the property view of all of the current controls in the last or current EZCode play or debug.
+- Var Listbox: Contains all of the current variables in the play or debug with there values.
+- Current Segment Textbox: Shows the current Segment being played.
+- Mini Console: A mini [console](#console).
+- Next Segment: This goes to the next [segment](EZCode-Docs#segments) in a [debug session](#debugging).
+- Next Breakpoint: This goes to the next [breakpoint] in the [debug session](#debugging).
+- Quit: This will end a [debug session](#debugging).
 
 ## Debugging
 
