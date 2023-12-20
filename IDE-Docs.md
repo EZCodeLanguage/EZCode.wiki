@@ -152,9 +152,13 @@ The Debug tab contains the following,
 
 ![Debug Example](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Debug_Example.png)
 
+Debugging is a way of playing a program where it shows certain values in the program as well as being able to go line by line through the code. This is great to use when trying to solve a problem that occurs in the code. To start a debug session, go to [Debug > Start > Debug File](#debug) or [Debug > Start > Debug Project](#debug). The hotkeys for that is F5 or F6. Use [Breakpoints](#breakpoints) to make it easier to debug a problem. The breakpoint will stop a debug program and wait for [Debug > Next Breakpoint](#debug) or [Debug > Next Segment](#debug) to be clicked to move on to the next segment or breakpoint. 
+
 ## Breakpoints
 
 ![Breakpoints](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Breakpoints.png)
+
+Breakpoints are used to pause a debug session so the programmer can view values or go line by line from there. To set a breakpoint in the code, use [Debug > Insert Breakpoint](#debug) or just F9. It will open up the [breakpoint](#breakpoints) dialog to make it easier to add a breakpoint. To remove it, go to [Debug > All Breakpoints](#debug) and select the breakpoint to remove. A breakpoint stores the file its in, the method its in (if no method, leave it blank), and the segment to stop at.
 
 ### Insert Breakpoints
 
