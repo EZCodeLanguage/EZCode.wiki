@@ -158,12 +158,13 @@ Debugging is a way of playing a program where it shows certain values in the pro
 
 ![Breakpoints](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Breakpoints.png)
 
-Breakpoints are used to pause a debug session so the programmer can view values or go line by line from there. To set a breakpoint in the code, use [Debug > Insert Breakpoint](#debug) or just F9. It will open up the [breakpoint](#breakpoints) dialog to make it easier to add a breakpoint. To remove it, go to [Debug > All Breakpoints](#debug) and select the breakpoint to remove. A breakpoint stores the file its in, the method its in (if no method, leave it blank), and the segment to stop at.
+Breakpoints are used to pause a debug session so the programmer can view values or go line by line from there. To set a breakpoint in the code, use [Debug > Insert Breakpoint](#debug) or just F9. It will open up the [insert breakpoint](#insert-breakpoint) dialog to make it easier to add a breakpoint. To remove it, go to [Debug > All Breakpoints](#debug) and select the breakpoint to remove. A breakpoint stores the file its in, the method its in (if no method, leave it blank), and the segment to stop at.
 
-### Insert Breakpoints
+### Insert Breakpoint
 
 ![Insert Breakpoint](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Breakpoints.Insert.png)
 
+This will automatically fill out some of the values of the breakpoint to make it easier to add it. It isn't perfect with the segments a may need to be checked. It will fill out the segment, method, and file of the breakpoint.
 
 ## Settings
 
@@ -196,3 +197,5 @@ Settings > Settings | Settings > Debug
 ## Text to Code
 
 ![Text to Code](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_To_Code.png)
+
+This converts normal text to formatted text to be put in wherever. It will convert this, `Hello World, My name is John Doe!` to `Hello\_World\c\_My\_name\_is\_John\_Doe\e`.
