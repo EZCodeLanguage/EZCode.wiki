@@ -11,7 +11,7 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 - [Bottom Tab Control](#bottom-tab-control)
 - [Debugging](#debugging)
 - [Settings](#settings)
-- [Project](#project)
+- [Project Settings](#project-settings)
 - [Text to Code](#text-to-code)
 </details>
 
@@ -172,27 +172,53 @@ Settings > Settings | Settings > Debug
 ----|----
 ![Settings IDE](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Settings.IDE.png) | ![Settings Debug](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Settings.Debug.png)
 
+The IDE Settings are to help personalize the experience for the user, as well as important insights to the IDE.
+- [Save Tree View Folder Accross Startups](#save-file-when-start-playing)
+- [Current Project](#current-project)
+- [Default Zoom](#default-zoom)
+- [Save File When Start Playing](#save-file-when-start-playing)
+- [Play In Dedicated Window](#play-in-dedicated-window)
+- [Key Presses Before Intellisense Refresh](#key-presses-before-intellisense-refresh)
+- [Allow Pausing Debug Session With Next Segment](#allow-pausing-debug-session-with-next-segment)
+- [Highlight Current Line](#highlight-current-line)
+
 ### Save Tree View Folder Accross Startups
+
+This will save the [Project Explorer](#project-explorer) over startups to allow the user to get right back into coding. Default is True.
 
 ### Current Project
 
+This is the current open [EZProject](EZProject-Docs). The current project will determine the project for [project settings](#project-settings), [playing project](#play), and [debugging project](#debug).
+
 ### Default Zoom
+
+This is the current zoom of the [Keyword Highlighting Textbox](#keyword-highlighting-textbox). Default is 100.
 
 ### Save File When Start Playing
 
+This will save the open file when starting to play to allow unsaved changes to be in the program and save the file. default is True.
+
 ### Play In Dedicated Window
+
+This will play the program in its own window. It doesn't effect debugging. Default is False.
 
 ### Key Presses Before Intellisense Refresh
 
+Intellisense uses the current text in the [Keyword Highlighting Textbox](#keyword-highlighting-textbox) to look for matches. It waits for so many presses before it refreshes the Intellisense for matches. Default is 5 presses.
+
 ### Allow Pausing Debug Session With Next Segment
+
+This allows the user to press [Next Segment](#debug) in the middle of debugging to pause the program and act like a breakpont was just hit. Default is True.
 
 ### Highlight Current Line
 
-## Project
+This will try to highlight the current segment that the code is on. It works best when debugging a file instead of a project. Default is True.
 
-### Project Settings
+## Project Settings
 
 ![Project Settings](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Project_Settings.png)
+
+The Project Settings Dialog is to make it easier for the user to edit the project settings. It takes the [current project](#current-project) and reads the [EZProj](EZProject-Docs) file. It can't read the file if there are any [EZProj Vars](EZProject-Docs#variable). It will try its best to read the file and display it in the dialog. It may not work perfectly specifically with the files to include. If the user updates the project settings with the dialog, a message box will pop up asking if the EZProj file should be updated. If this is not wanted, the Project Settings will revert back to the file. If it is wanted, then the [current project's](#current-project) EZProj file will be updated to show the new project settings.
 
 ## Text to Code
 
