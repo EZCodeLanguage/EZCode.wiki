@@ -20,7 +20,7 @@ There are many programs that make up EZCode. To make it simple and prevent any e
 
 ### Website
 
-You can find EZCode at [The Official EZCode Website](https://ez-code.web.app). You can also find it on the [JBros Development Page](https://jbros-development.web.app).
+You can find EZCode at [The Official EZCode Website](https://ez-code.web.app). You can also find it on the [JBros Development Page](https://jbros-development.web.app/ezcode.html).
 
 ---
 
