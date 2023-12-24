@@ -76,7 +76,7 @@ Default = "True"
 
 The `icon` property is the Icon of the program. It takes a file path with a `.ico` extension. The path can be local using `~/` or `~\`.
 
-Default = "C:\\Users\\<USER_NAME>\\AppData\\Roaming\\EZCode\\EZCode\\EZCode_Logo.ico"
+Default = `C:\ProgramData\EZCode\EZCode\EZCode_Logo.ico`
 
 ### Include
 
