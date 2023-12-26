@@ -826,6 +826,7 @@ These are the list of all of the property references for controls `controlName:p
 - `readonly`: If the control is a textbox, it will return the readonly property.
 - `image`: Returns the control's Background image's file path.
 - `imagelayout`: Returns the control's image layout.
+- `name`: Returns the control's name
 
 ### Window References
 
