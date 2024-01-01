@@ -12,7 +12,7 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 - [Debugging](#debugging)
 - [Settings](#settings)
 - [Project Settings](#project-settings)
-- [Text to Code](#text-to-code)
+- [Format Text](#format-text)
 </details>
 
 ## Tool Strip
@@ -224,8 +224,8 @@ This will try to highlight the current segment that the code is on. It works bes
 
 The Project Settings Dialog is to make it easier for the user to edit the project settings. It takes the [current project](#current-project) and reads the [EZProj](EZProject-Docs) file. It can't read the file if there are any [EZProj Vars](EZProject-Docs#variable). It will try its best to read the file and display it in the dialog. It may not work perfectly specifically with the files to include. If the user updates the project settings with the dialog, a message box will pop up asking if the EZProj file should be updated. If this is not wanted, the Project Settings will revert back to the file. If it is wanted, then the [current project's](#current-project) EZProj file will be updated to show the new project settings.
 
-## Text to Code
+## Format Text
 
-![Text to Code](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_To_Code.png)
+![Format Text](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_To_Code.png)
 
 This converts normal text to formatted text to be put in wherever. It will convert this, `Hello World, My name is John Doe!` to `Hello\_World\c\_My\_name\_is\_John\_Doe\e`.
