@@ -6,7 +6,7 @@ The Installer gives the options to `Uninstall` or `Install` EZCode. \
 If 'Uninstall' is selected, it will verify that you want to do that, and then it will uninstall EZCode. \
 If 'Install' is selected, A selection will appear on what to install (the programs in the page). \
 After that, it will clone a copy of EZCode and trim it up to only the EZCode Library and EZPlayer-WinForms directories from the repository. It clones it to `C:\ProgramData\EZCode`. \
-After that, It installs the optional and mandatory programs to `C:/Program Files/EZCode/`.
+After that, It installs the optional and mandatory programs to `C:/Program Files (x86)/EZCode/`.
 
 # EZPlayer
 
