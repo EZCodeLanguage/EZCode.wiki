@@ -267,6 +267,29 @@ The `input` keyword is used for getting inputs from the computer. This keyword o
 - `input mouse position X_or_Y`: returns the value of the position of the mouse axis.
     - `input mouse position x => mouse_x`: `mouse_x` is equal to the x position of the mouse
 
+
+### Instance
+
+The `insetance` keyword is used for declaring a control. It's placed before the keyword to edit the syntax of the control declaration. The syntax, `instance control properties` removes the name declaration, but requires it as one of the [properties](#properties).
+```
+var i 0
+loop 10 {
+    instance shape name:box'i', bg:[255;0;0]
+    i + 1
+}
+```
+This is the most common use of `instance`. It allows 10 different shapes to be made each with uinque names. The names of the shapes shown above would be, `box0`, `box1`, etc. The shape can be accessed with a variable in the name as follows, (#properties).
+```
+group boxes new
+var i 0
+loop 10 {
+    instance shape name:box'i', bg:[255;0;0]
+    boxes add box'i'
+    i + 1
+}
+```
+This will add all of the shapes to a group. This can only be done with the `instance` keyword because the normal way of decalring a control will check if a control already exists by that name and set it to it if it does.
+
 ### Intersects
 
 The `intersects` keyword was made for checking if two controls are intersecting each other. It uses [Output Characters](#output-characters) to return values. The syntax is simple: `intersects conntol_1 control_2`. An example of this being used is as follows.
@@ -574,6 +597,8 @@ Properties are the different values a control or window has. Properties are sepa
 - `poly` or `p`: This is the polygon count for [shapes](#shape). Lowest is 3 (being a triangle) and there is no max. Takes a number.
 - `image`: This is the background image of the control. It takes in a file URL. If the url is not a local path, then replace the `C:\` with `C\;/` and all of the other backslashes `\` to forward slashes `/`.
 - `imagelayout`: This is the image layout of the control. It takes one of the following options, `tile`, `center`, `zoom`, `none`, or `stretch`.
+- `align`: This will align the text only in [labels](#label) and [buttons](#button). It takes one of the following, `topleft`, `topcenter`, `topright`, `middleleft`, `middlecenter`, `middleright`, `bottomleft`, `bottomcenter`, or `bottomright` to align the text.
+- `name`: The name of the control. Takes any text.
 
 ### Window's Properties
 
@@ -894,4 +919,4 @@ loop 10
 
 ## Errors
 
-Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Repos\test.ezcode - Start : Expected only one ':' for 'if' in segment 1`. The first part of the error is the file and method. The middle is the message, and the end is the segment. This error occurs when there are multiple `:` in a [if statement](#if).
+Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Repos\test.ezcode - Start : Expected only one ':' for 'if' in segment 1 : line of code`. The first part of the error is the file and method. The middle is the message with the segment. The last bit is the segment of code that caused the error. If none is there, then EZCode does not know why the error occured. The example error above occurs when there are multiple `:` in a [if statement](#if).
