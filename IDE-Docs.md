@@ -148,6 +148,10 @@ The Debug tab contains the following,
 - Next Breakpoint: This goes to the next [breakpoint] in the [debug session](#debugging).
 - Quit: This will end a [debug session](#debugging).
 
+Added in IDE 1.0.8. Not in the picture above.
+- Var View: Click the `...` in the Var[] View to open the property view of all of the current variables and lists in the last or current EZCode play or debug.
+- Group View: Click the `...` in the Group[] View to open the property view of all of the current groups in the last or current EZCode play or debug.
+
 ## Debugging
 
 ![Debug Example](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Debug_Example.png)
