@@ -321,6 +321,7 @@ The `list` keyword is used to declare a list. A list is an array of values and i
 - `list name clear`: Clears all of the values from the list
 - `list name destroy`: Destroys the list making it inaccessible
 An example of `list` is as follows.
+- `list name split value splitter`: This will set the list to text split by the splitter value. An example, `list name split Yes;No;Maybe ;`. This will set the list to `Yes;No;Maybe` split by the semicolon `;`.
 ```
 var name John Doe
 list main new : Hello, 'name'
