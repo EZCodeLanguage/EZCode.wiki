@@ -703,20 +703,21 @@ Here is the list of special characters.
 - `\;`: Value of colon ':'
   - `if \; = whatever : `: The `\;` is changed to a `:` and is allowed by the if statement (only 1 colon for the line of an if statement).
 - `\q`: Value of equal sign '='
-  - `var txt a\_\q\_b `: The `\q` is changed to `=`. Althogh `var txt a = b` could also output the same thing.
+  - `var txt a\_\q\_b `: The `\q` is changed to `=`. Although `var txt a = b` could also output the same thing.
 - `\c`: Value of comma ','
-  - `label name text:Hi\c everybody!`: This creates a label and sets its text to `Hi, everybody!` and doesn't mess up the the properties by using a comma.
+  - `label name text:Hi\c everybody!`: This creates a label and sets its text to `Hi, everybody!` and doesn't mess up the properties by using a comma.
 - `\e`: Value of exclamation mark '!'
-  - `var name \e`:  The `\e` is changed to `!`. Althogh `var name !` could also output the same thing.
+  - `var name \e`:  The `\e` is changed to `!`. Although `var name !` could also output the same thing.
+- `\p`: Value of period '.'. No great use for this except in [EZText](EZtext-Docs)
 - `\$`: Value of pipe '|'
-  - `print Agency \$ Thing`: This outputs `Agency | Thing` without causing an error of there be a pipe `|` character seperating the lines of code.
+  - `print Agency \$ Thing`: This outputs `Agency | Thing` without causing an error of there be a pipe `|` character separating the lines of code.
 - `\&`: Value of semicolon ';'
-  - `var semi \&`: The `\&` is changed to `;`. Althogh `var semi ;` could also output the same thing.
+  - `var semi \&`: The `\&` is changed to `;`. Although `var semi ;` could also output the same thing.
 - `\-`: Returns a value with the '\-' taking out the character before it
   - `var val h3 | val = 'val'\- `: This will output `h` by subtracting the last character from `h3`.
 - `\"`: Value of single quote '''
   - `var val hello | print \"'val'\"`: This will output `'hello'`.
-- `\->`: Value of `->`. This is nessicary because of [Arrow Continuing Code](#arrow-continuing-code).
+- `\->`: Value of `->`. This is necessary because of [Arrow Continuing Code](#arrow-continuing-code).
   - `print value \-> 10`: This outputs `value -> 10`.
 
 ### Other Text Modifiers
