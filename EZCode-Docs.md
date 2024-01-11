@@ -253,7 +253,7 @@ To extend the argument to have more than one condition is can be done with the `
 
 The `input` keyword is used for getting inputs from the computer. This keyword outputs its value using output characters ( See [Output Characters](#output-characters)). The syntax is as follows.
 - `input console`: waits for the user to input into the [console](Programs#console).
-    - `input [console](Programs#console) => var_input`: `var_input` is equal to what the user inputted into the [console](Programs#console).
+    - `input console => var_input`: `var_input` is equal to what the user inputted into the [console](Programs#console).
 - `input key`: returns all of the Keys being pressed as text.
     - `input key => keys`: `keys` is equal to all of the keys being pressed separated by `, `. As an example, if 'A' and 'B' were being pressed at the same time, then the output would be `A, B`. 
 - `input key keyName`: returns a boolean if the key is being pressed.
