@@ -4,4 +4,5 @@ Here is the EZCode Wiki. In it includes the official docs for EZCode, EZProj, an
 - ### [Overview](Home)
 - ### [Programs](Programs)
 - ### [EZProj Docs](EZProject-Docs)
+- ### [EZText Docs](EZText-Docs)
 - ### [IDE Docs](Ide-Docs)
