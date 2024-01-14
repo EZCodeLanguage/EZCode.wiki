@@ -49,15 +49,18 @@ __Directory:__
 - [Divide Variable](#divide-variable)
 - [If](#if)
 - [If not](#if-not)
+- [Math](#math)
 - [Multiply variable](#multiply-variable)
 - [Play](#play)
 - [Remove from list](#remove-from-list)
 - [Replace in list](#replace-in-list)
+- [Split list](#split-list)
 - [Stop](#stop)
 - [Subtract from variable](#subtract-from-variable)
 - [Wait](#wait)
 - [Write to console](#write-to-console)
-- [Write to File](#write-to-file)
+- [Write to file](#write-to-file)
+- [Variable equals](#variable-equals)
 
 ---
 
@@ -119,7 +122,50 @@ The syntax is, `Divide Var by value`. `Var` is the name of the variable. This tr
 
 ### If 
 
+The syntax to this is similar to EZCode, `if argument : code...`. Although, `:` the same as putting `then` or `, then` with the [replacements](#replacements). As an example, `if X is greater than or equal to 20, then X is equal to 50`. This will translate to `if x >= 20 : X = 50`. It can also create variables inside of the if with the followinf syntax,
+- `if A intersects B then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : intersects A B
+    if 'EZTEXT_GENERATED_VARIABLE' : CODE
+    ```
+- `if the console input is equal to TEXT then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : input console
+    if 'EZTEXT_GENERATED_VARIABLE' = TEXT : CODE
+    ```
+- `if the contents of the file FILEPATH is equal to TEXT then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : file read FILEPATH
+    if 'EZTEXT_GENERATED_VARIABLE' = TEXT : CODE
+    ```
+- `if KEY is being pressed then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : input key KEY
+    if 'EZTEXT_GENERATED_VARIABLE' : CODE
+    ```
+- `if the BUTTON mouse button is being pressed then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : input mouse button BUTTON
+    if 'EZTEXT_GENERATED_VARIABLE' : CODE
+    ```
+- `if the X/Y mouse position is equal to VALUE then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : input mouse position X/Y
+    if 'EZTEXT_GENERATED_VARIABLE' = VALUE : CODE
+    ```
+- `if the mouse wheel state is equal to VALUE then CODE`: This will translate to, 
+  - ```
+    var EZTEXT_GENERATED_VARIABLE : input mouse wheel
+    if 'EZTEXT_GENERATED_VARIABLE' = VALUE : CODE
+    ```
+
 ### If Not
+
+The syntax is, `if not : CODE`. `:` is replaced by `then` or `, then` with the [replacements](#replacements). It is translated to `else : CODE`. It is only used after an [if](#if) and will be executed if it is false.
+
+### Math
+
+The syntax is, `VAR = MATH`. `MATH` is any mathematical stuff including Functions. The `=` is the same as `is equal to` or `equals` with [replacement](#replacements). It translates to, `var VAR : math MATH`.
 
 ### Multiply Variable
 
@@ -127,11 +173,23 @@ The syntax is, `Multiply Var by value`. `Var` is the name of the variable. This 
 
 ### Play
 
+The syntax is, `play the file/project FILEPATH`. Either use `file` or `project`. It is translated as `file play file/project FILEPATH`.
+
 ### Remove From List
+
+The syntax is, `Remove INDEX/VALUE in list NAME`. `NAME` is the name of the list and `INDEX/VALUE` is either the index or value that is going to be removed. It is translated to `NAME remove INDEX/VALUE`.
 
 ### Replace In List
 
+The syntax is, `Replace INDEX with VALUE in list NAME`. `NAME` is the name of the list. `INDEX` is the index of the value that is going ot be replaced with `VALUE`. It is translated to `NAME equals INDEX VALUE`.
+
+### Split List
+
+The syntax is `NAME = split by VALUE SPLITTER`. The `=` is the same as `is equal to` or `equals` with [replacement](#replacements). The `NAME` is the name of the list, `VALUE` is the value going to be split, and the `SPLITTER` is the value that is going to split the `VALUE`. It translates to, `NAME split VALUE SPLITTER`.
+
 ### Stop
+
+The syntax, `Stop the program/file`. Expected either `program` or `file`. Translates to `stop program` or `stop file`.
 
 ### Subtract From Variable 
 
@@ -139,8 +197,16 @@ The syntax is, `Add value from Var`. `Var` is the name of the variable. This tra
 
 ### Wait
 
+The syntax is, `Wait X miliseconds` or `Wait until X is equal to true`. `X` in the first example is a number. In the second example, it is an argument. It translates to, `await X`.
+
 ### Write To Console
+
+The syntax is, `Write TEXT to the console`. `TEXT` is the text that ias going to be written to the console. It can be more than one word. It translates to, `print TEXT`.
 
 ### Write To File
 
 The syntax is, `Write TEXT to the file FILEPATH`. `FILEPATH` is the file path and `TEXT` is the text that is going to be written. This will translate to `file write TEXT FILEPATH`.
+
+### Variable Equals
+
+The syntax is, `VAR = VALUE`. `VALUE` is the value that the variable is going to be equal to. The `=` is the same as `is equal to` or `equals` with [replacement](#replacements). It translates to, `VAR = VALUE`.
