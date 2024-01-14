@@ -15,6 +15,26 @@ if 'EZTEXT_GENERATED_VARIABLE' = AddFifty : X + 50
 else : X - 50
 ```
 
+## Replacements
+
+Some series of text is replaced when creating the different lines to execute. Here is the C# code used for this
+```csharp
+string[] lines = EZText.Replace(".", "|").Split(new[] { '\n', '|' }).Select(x => x.Trim()
+    .Replace("is not equal to", "!=")
+    .Replace("is not", "!")
+    .Replace("is equal to", "equals")
+    .Replace(" equals ", " = ")
+    .Replace("is greater than or equal to", ">=")
+    .Replace("is less than or equal to", "<=")
+    .Replace("is greater than", ">")
+    .Replace("is less than", "<")
+    .Replace(", then ", " then ")
+    .Replace(" then ", " : ")
+    .Replace("[p]", ".")
+    .Replace("[SPACE]", " ")
+    ).Where(y => !y.Equals("")).ToArray();
+```
+
 ## Syntax
 __Directory:__
 - [Add to list](#add-to-list)
