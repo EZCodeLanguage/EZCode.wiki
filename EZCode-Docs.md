@@ -580,6 +580,7 @@ Special Keywords modify the code. The are started with `#`. The `#` can be conne
 - [Create Error](#create-error)
 - [Current File](#current-file)
 - [Project Properties](#project-properties)
+- [EZText Start and End](#eztext-start-and-end)
 
 ### Suppress Error
 
@@ -605,6 +606,20 @@ This is used to set the project properties without using an EZProj file. This is
 # project properties : name:Project Properties Test, isviusal:true
 ```
 All the properties are the [EZProj Properties](EZProject-Docs).
+
+### EZText Start and End
+
+This is used to start and end [EZText](eztext-docs). Here is an example,
+```
+print This is EZCode
+
+# eztext start
+Write This is EZText to the console.
+# eztext end
+
+print This is EZCode
+```
+If there is no `# eztext end` then it will just assume the rest of the document is EZText.
 
 ## Properties
 
