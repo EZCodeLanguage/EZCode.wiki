@@ -349,6 +349,45 @@ loop values:length {
 ```
 The code above loops through a list and prints the list's values.
 
+### Math
+
+The `math` keyword is used to complete mathematic equations. It uses [Output Characters](#output-characters) to return the value. Here is an example,
+```
+var X 100
+math X / 50 + 10 => Output
+```
+In this example, a variable named `X` is created and assigned the value of `100`. Then the variable `Output` is assigned to `X / 50 + 10` which will return `12`. 
+
+There is Mathematical Functions that can be used inside of the segment. Here is a list of all of them,
+- `abs(Value)`: This will return the absolute value of the value inputted
+- `neg(Value)`: This will return the negative of the value inputted
+- `sq(Value)`: This will return the inputted value squared
+- `sqr(Value)`: This will return the square root of the inputted value
+- `round(Value)`: This will return the value inputted to the nearest whole number
+- `pow(Value,Exponent)`: This will retutn the value to the poswer of the Exponent inputted
+- `clamp(Value,Min,Max)`: This will return the Value withen the minumum and maximum inputted
+- `sum(Value1,Value2,etc)`: This will return the sum of all of the values inputted
+- `avg(Value1,Value2,etc)`: This will return the average of all of the values inputted
+- `min(Value1,Value2,etc)`: This will return the lowest number inputted
+- `max(Value1,Value2,etc)`: This will return the largest number inputted
+- `pi()`: This will return pi (π `3.1415927`)
+
+For the Math Functions, there can not be any spaces inbetween the inputs. For example, the average function, `avg(100,30,80,90,20)`. In this, there can be no spaces in between the commas. Here is an example of the funtions being used,
+```
+var X 0
+var BoundsEnd 100
+loop isRunning {
+    await 100
+    // Movement
+    var Left : input key Left
+    var Right : input key Right
+    if Left : X - 10 | if Right : X + 10
+    // Bounds
+    math clamp(X,0,BoundsEnd) : X
+}
+```
+In this example, A simple movement system is created with `Left` and `Right` movement. The code will then clamp `X` in between `0` and `BoundsEnd` which equals `100`.
+
 ### MessageBox
 
 The `messagebox` keyword is used to display a message to the user through a Window's popup message. The syntax is simple, `messagebox` title text`.
@@ -357,7 +396,7 @@ The `messagebox` keyword is used to display a message to the user through a Wind
 
 A method is code that can be called from anywhere in the program. Its syntax is as follows, `method name` or `method name : values`. It needs [`endmethod`](#endmethod) to end the method. If there is no [endmethod](#endmethod), then the program will give an error and will not run. Here is an example,
 ```
-method start
+method Start
 
     //code...
 
@@ -367,7 +406,7 @@ If there is one method in the program, then all code needs to be in methods. The
 
 The way methods with values work is it takes values and there default value, `method name : val1:defaultVal, val2:defaultVal`. A method will also return the variables given into the method. Here is an example of a method with values,
 ```
-method start
+method Start
 
     var Value 10
     
@@ -388,7 +427,7 @@ In this example, the `Clamp` method takes 3 values, `value`, `min`, and `max`. W
 
 A method without values can be called like this,
 ```
-method start
+method Start
     ExampleMethod
 endmethod
 
@@ -406,7 +445,7 @@ here are the various ways to call a method:
 
 Here is a great example of methods being used:
 ```
-method start
+method Start
     global var running true
     loop running {
         await 10
