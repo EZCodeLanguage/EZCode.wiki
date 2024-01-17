@@ -243,6 +243,9 @@ This converts normal text to formatted text to be put in wherever. It will conve
 
 ![EZText to EZCode](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/EZText_To_EZCode.png)
 
+This Translates [EZText](eztext-docs) to [EZCode](ezcode-docs). Type in the EZText on top and press Translate. The code will appear on the bottom textbox. If there is an error in the EZText, it may not appear on the bottom textbox.
+
 ## Window Designer
 
 ![Window Designer](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Window_Designer.png)
+
