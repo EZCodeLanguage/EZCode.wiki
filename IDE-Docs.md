@@ -13,6 +13,8 @@ The EZ IDE is the easiest way to develop with EZCode. It has a [Debugger](#debug
 - [Settings](#settings)
 - [Project Settings](#project-settings)
 - [Format Text](#format-text)
+- [EZText-To-EZCode](#eztext-to-ezcode)
+- [Window Designer](#window-designer)
 </details>
 
 ## Tool Strip
@@ -59,9 +61,16 @@ This is used to create a new project. Input the Project's directory and name. Th
 - Edit > Redo: Redos the last Action in the [Keyword Highlighting Textbox](#keyword-highlighting-textbox).
 - Clear Tree View: Clears the [Project Explorer](#project-explorer).
 - Refresh Tree View: Refreshes the [Project Explorer](#project-explorer) to any changes in the current directory.
-- Text To Code: Opens [Text to Code](#text-to-code) dialog.
 - Project Settings: Opens the [Project Settings](#project-settings) dialog.
 - Settings/Preferences: Opens the [Settings](#settings) dialog.
+
+### Tools
+
+![Tools](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Tool_Strip.Tools.png)
+
+- Format Text: Opens the [Format Text](#format-text) dialog.
+- EZText to EZCode: Opens the [EZText to EZCode](#eztext-to-ezcode) dialog.
+- Window Designer: Opens the [Window Designer](#window-designer) window.
 
 ### Play
 
@@ -229,3 +238,11 @@ The Project Settings Dialog is to make it easier for the user to edit the projec
 ![Format Text](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Text_To_Code.png)
 
 This converts normal text to formatted text to be put in wherever. It will convert this, `Hello World, My name is John Doe!` to `Hello\_World\c\_My\_name\_is\_John\_Doe\e`.
+
+## EZText to EZCode
+
+![EZText to EZCode](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/EZText_To_EZCode.png)
+
+## Window Designer
+
+![Window Designer](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Window_Designer.png)
