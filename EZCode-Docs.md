@@ -40,6 +40,7 @@
 - [label](#label)
 - [list](#list)
 - [Loop](#loop)
+- [Math](#math)
 - [MessageBox](#messagebox)
 - [Method](#method)
 - [Print](#print)
