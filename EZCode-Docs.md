@@ -655,6 +655,8 @@ Properties are the different values a control or window has. Properties are sepa
 - `imagelayout`: This is the image layout of the control. It takes one of the following options, `tile`, `center`, `zoom`, `none`, or `stretch`.
 - `align`: This will align the text only in [labels](#label) and [buttons](#button). It takes one of the following, `topleft`, `topcenter`, `topright`, `middleleft`, `middlecenter`, `middleright`, `bottomleft`, `bottomcenter`, or `bottomright` to align the text.
 - `name`: The name of the control. Takes any text.
+- `visible`: If the control is visible.
+- `anchor`: Anchors the control to the [Window](#window). If the window resizes, then the control will resize with it. It Accepts `none`, `left`, `right`, `top`, and/or `down`. It always needs one vertical and one horizantal. If none are given, it will revert to `left` or `top`. 
 
 ### Window's Properties
 
