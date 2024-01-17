@@ -249,3 +249,4 @@ This Translates [EZText](eztext-docs) to [EZCode](ezcode-docs). Type in the EZTe
 
 ![Window Designer](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Window_Designer.png)
 
+The Window Designer is a tool to help design UI and convert that to EZCode. The Main panel in the window is where all of the designing is. To add a control, click one of the Add buttons on the bottom left. The `Delete Selected` will delete the selcted control from the screen.  
