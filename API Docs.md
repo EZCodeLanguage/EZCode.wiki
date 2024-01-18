@@ -1,4 +1,2 @@
 # EZCode API
 
-## fsdsdf
-dfs
