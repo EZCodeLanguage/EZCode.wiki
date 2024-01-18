@@ -249,4 +249,11 @@ This Translates [EZText](eztext-docs) to [EZCode](ezcode-docs). Type in the EZTe
 
 ![Window Designer](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/Window_Designer.png)
 
-The Window Designer is a tool to help design UI and convert that to EZCode. The Main panel in the window is where all of the designing is. To add a control, click one of the Add buttons on the bottom left. The `Delete Selected` will delete the selcted control from the screen.  
+The Window Designer is a tool to help design UI and convert that to EZCode. The Main panel in the window is where all of the designing is. To add a control, click one of the Add buttons on the bottom left. The `Delete Selected` will delete the selcted control from the screen. Press `Generate Code` to generate the EZCode to display that Window. Press `Copy Code` to copy the code. The `To Front` and `To Back` will bring the selected control to the front or back. At the top right, there is a display menu to select a control. On the right panel, the property grid is what is used to change the contorl's properties. There are 4 catagories,
+- `_Properties` Contains the main properties of the controls.
+- `Button and Label` Contains the properties that just apply to Buttons and Labels.
+- `Shape` Contains the properties that just apply to Shapes.
+- `Textbox` Contains the properties that just apply to Textboxes.
+- `Window` Contains the properties that just apply to the Window (The first option in the display menu. Default `MAIN`).
+
+Click a control to select it. Left click to move it, Right click to resize it, and Middle mouse click to change the color. You can also do that in the properties panel. 
