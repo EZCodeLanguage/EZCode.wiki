@@ -13,7 +13,13 @@ Package Manager
 >  ```
 To view more ways to install EZCode Package, go to https://www.nuget.org/packages/EZCode.
 
-## EZCode Sample
+# Overview
+- [EZCode Samples](#ezcode-sample)
+- [Set Up EZCode in Program](#set-up-ezcode-in-program)
+- [Set Up EZProject in Program](#set-up-ezproject-in-program)
+- [Set Up EZPlayer in Program](#set-up-ezplayer-for-program)
+
+# EZCode Sample
 
 Example with returning a `string`.
 ```csharp
@@ -61,7 +67,7 @@ internal static class Program
 }
 ```
 
-## Set Up [EZCode](ezcode-docs) in Program
+# Set Up [EZCode](ezcode-docs) in Program
 
 First decide which type of program you are using EZCode for,
 - A text based program with only text input/output.
@@ -95,7 +101,7 @@ So now an instance of EZCode should be created and initialized to supply the nee
 ezcode.Play("print Hello World!");
 ```
 
-## Set Up [EZProject](EZProject-docs) in Program
+# Set Up [EZProject](EZProject-docs) in Program
 
 Before going over this section, read over the [section](#set-up-ezcode-in-program) before this. After EZCode has been initialized, use the `PlayFromProj` method to play.
 ```csharp
@@ -118,7 +124,7 @@ public EZProj(Stream file, string filepath = "") // Contents and optionally File
 ```
 In most cases, you want to use `EZProj(EzCode code, string _file = "")` incase `# project properties` are used in the EZCode file with the (see [Special Keywords](EZCode-Docs#project-properties)).
 
-## Set Up EZPlayer For Program
+# Set Up EZPlayer For Program
 
 EZPlayer is designed to simplify displaying **Window based Program**, **Console based Programs**, and **Visual Output programs**. It takes care of displaying the console and visual output with a standered console look-alike window.
 ```csharp
