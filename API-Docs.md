@@ -56,9 +56,6 @@ internal static class Program
         EzCode ezcode = new EzCode() {
             Code = "EZCode...",
         };
-        EzCode ezcode = new EzCode() {
-            Code = "EZCode...",
-        };
         EZProj ezproj = new EZProj(ezcode);
         EZPlayer player = new Player(ezproj)
 
