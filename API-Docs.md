@@ -19,6 +19,7 @@ To view more ways to install EZCode Package, go to https://www.nuget.org/package
 - [Set Up EZProject in Program](#set-up-ezproject-in-program)
 - [Set Up EZPlayer in Program](#set-up-ezplayer-for-program)
 - [All Public Methods and Variables](#all-public-methods-and-variables)
+- [Debugger In Project](#debugger-in-project)
 
 # EZCode Sample
 
