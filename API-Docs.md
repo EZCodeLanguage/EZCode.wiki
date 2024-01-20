@@ -485,7 +485,7 @@ public Debugger(EzCode ezcode, Breakpoint[] breakpoints, TextBox? highlightTextB
 - `highlightTextBox` The Textbox to highlight the current line. This is optional and the highlighting is not always accurate.
 - `currentLineTextbox` The textbox to display the current line. This is optional
 
-This is a one way to initialize and start session. Make sure the EZCode class is already [initialized](#intitialize).
+This is a one way to initialize and start session. Make sure the EZCode class is already [initialized](#intitialize). This the cod used in the [IDE](Programs#ez-ide),
 ```csharp
 Debugger Debug = new Debugger(ezcode, DebugSave.Breakpoints, FCTB_Highlight, CurrentLine);
 Debug.StartDebugSession(ezproj.Program);
