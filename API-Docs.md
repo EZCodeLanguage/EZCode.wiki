@@ -403,7 +403,7 @@ public bool SetScriptDirectory(string scriptDirectory)
 }
 ```
 
-### `Stop`
+### `Stop()`
 
 This stops the current EZCode run.
 ```csharp
