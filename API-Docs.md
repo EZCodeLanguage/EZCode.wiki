@@ -19,6 +19,7 @@ To view more ways to install EZCode Package, go to https://www.nuget.org/package
 - [Set Up EZProject in Program](#set-up-ezproject-in-program)
 - [Set Up EZPlayer in Program](#set-up-ezplayer-for-program)
 - [All Public Methods and Variables](#all-public-methods-and-variables)
+- [Debugger In Project](#debugger-in-project)
 
 # EZCode Sample
 
@@ -402,7 +403,7 @@ public bool SetScriptDirectory(string scriptDirectory)
 }
 ```
 
-### `Stop`
+### `Stop()`
 
 This stops the current EZCode run.
 ```csharp
@@ -484,7 +485,7 @@ public Debugger(EzCode ezcode, Breakpoint[] breakpoints, TextBox? highlightTextB
 - `highlightTextBox` The Textbox to highlight the current line. This is optional and the highlighting is not always accurate.
 - `currentLineTextbox` The textbox to display the current line. This is optional
 
-This is a one way to initialize and start session. Make sure the EZCode class is already [initialized](#intitialize).
+This is a one way to initialize and start session. Make sure the EZCode class is already [initialized](#intitialize). This the code used in the [IDE](Programs#ez-ide),
 ```csharp
 Debugger Debug = new Debugger(ezcode, DebugSave.Breakpoints, FCTB_Highlight, CurrentLine);
 Debug.StartDebugSession(ezproj.Program);
