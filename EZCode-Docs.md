@@ -979,4 +979,89 @@ loop 10
 
 ## Errors
 
-Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Repos\test.ezcode - Start : Expected only one ':' for 'if' in segment 1 : line of code`. The first part of the error is the file and method. The middle is the message with the segment. The last bit is the segment of code that caused the error. If none is there, then EZCode does not know why the error occured. The example error above occurs when there are multiple `:` in a [if statement](#if).
+Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Directorty\file.ezcode - Method : (ex00) Error Message in segment 1 : line of code`. The first part of the error is the file and method. The middle is the error id, the message, and the segment. The last bit is the segment of code that caused the error. If none is there, then EZCode does not know why the error occured. 
+
+### Error IDs
+
+<details>
+  <summary>Directory</summary>
+
+- [ex00](#ex00)
+- [ex01](#ex01)
+- [ex02](#ex02)
+- [ex03](#ex03)
+- [ex04](#ex04)
+- [ex05](#ex05)
+- [ex06](#ex06)
+- [ex07](#ex07)
+- [ex08](#ex08)
+- [ex09](#ex09)
+</details>
+
+#### ex00
+
+An unknown error occured.
+```csharp
+$"An error occured in {SegmentSeperator} {codeLine}"
+```
+
+#### ex01
+
+An error occured with a keyword. Very broad and not specific.
+```csharp
+$"An error occured with '{keyword}' in {SegmentSeperator} {codeLine}"
+```
+
+#### ex02
+
+Naming Violation with control, variable, list, or group.
+```csharp
+$"Naming violation in {SegmentSeperator} {codeLine}. '{name}' can not be used as a name"
+```
+
+#### ex03
+
+Could not find control by that name. 
+```csharp
+$"Could not find a Control named '{name}' in {SegmentSeperator} {codeLine}"
+```
+#### ex04
+
+Could not find a Variable or Sound Player ny that name.
+```csharp
+$"Could not find a Variable or Sound Player named '{name}' in {SegmentSeperator} {codeLine}"
+```
+#### ex05
+
+Could not find a Group by that name.
+```csharp
+$"Could not find a Group named '{name}' in {SegmentSeperator} {codeLine}"
+```
+
+#### ex06
+
+Could not find a Window by that name.
+```csharp
+$"Could not find a Window named '{name}' in {SegmentSeperator} {codeLine}"
+```
+
+#### ex07
+
+Naming violation. There is already a variable, control, list, or group named that.
+```csharp
+$"Naming violation in {SegmentSeperator} {codeLine}. There is already a '{keyword}' named '{name}'"
+```
+
+#### ex08
+
+Unable to solve the equation.
+```csharp
+$"Unable to solve the equation in {SegmentSeperator} {codeLine}"
+```
+
+#### ex09
+
+Cannot name that variable, list, control, or group to that because there is already a method named that.
+```csharp
+$"Can not name '{keyowrd}' as '{name}' because there is a method already named '{name}' in {SegmentSeperator} {codeLine}"
+```
