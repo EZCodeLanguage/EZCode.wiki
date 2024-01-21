@@ -634,6 +634,7 @@ Properties are the different values a control or window has. Properties are sepa
     shape1 x:50
     ```
 - `focus`: This is used to set the control as the focus control. Takes [argument](#arguments).
+- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, `italic`, or `strikeout`.
 - `readonly`: This is used only for [textboxes](#textbox). It will make the user unable to change the text of the textbox. Takes [argument](#arguments).
 - `enable`: This will enable or unenable the control. Takes [argument](#arguments).
 - `font`: This is used to change the font of the control. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, or `strikeout`.
@@ -663,7 +664,7 @@ Properties are the different values a control or window has. Properties are sepa
 
 - `focus`: This is used to set the window as the focus window. Takes [argument](#arguments).
 - `enable`: This will enable or unenable the window. Takes [argument](#arguments).
-- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, or `strikeout`.
+- `font`: This is used to change the default font of the window. Syntax is as so: `font[Font_Name;Size;Style]`. The `Font_Name` is the name of the font (example: `Arial`. Uses fonts allowed by Microsoft). `Size` is the size of the font (example: `12`). Can not be negative size. `Style` is like `bold`, `regular`, `underline`, `italic`, or `strikeout`.
 - `autosize` or `auto`: This sets the window's size to match the controls within it. Takes [argument](#arguments).
 - `text` or `t`: The text the window shows. Takes any text.
 - `x`: The x position of the window. Start position needs to be set to manual (`startposition:manual`). Takes a number.
@@ -808,6 +809,29 @@ shape s x:50, y:50
 print X = s:x
 ```
 The creates a shape and prints its X value.
+
+### Variable, List, and Group References
+
+Variables, Lists, and Groups each have `length` reference which returns the length of the value. 
+- group: 
+  - `length` returns how many controls are in the group
+- variable: 
+  - `length` returns the length of characters of the value
+  - `contains` returns `1` or `0` if the value is in the variable
+- list: 
+  - `length` returns how many values are in the list
+  - `contains` returns `1` or `0` if the value is contained in the list
+
+```
+var val abcdef
+var Leng val:length
+// returns 6
+```
+```
+var val abcdef
+var Con val:contains:abc
+// returns 1
+```
 
 ### System References
 
@@ -981,6 +1005,8 @@ loop 10
 
 Errors are the way EZCode communicates that something wrong is with the code. If it can, it will explain what is wrong, and maybe how to fix it. Depending on the Project Properties, it may include what file the error is in, [Method](#method) it is in, and also what [Segment](#segments) it is in. Here is an example of an error, `C:\Directorty\file.ezcode - Method : (ex00) Error Message in segment 1 : line of code`. The first part of the error is the file and method. The middle is the error id, the message, and the segment. The last bit is the segment of code that caused the error. If none is there, then EZCode does not know why the error occured. 
 
+If there is an error that is just a message and keeps the program from running, it is because the [methods](#method) aren't set up properly. Here is an example, `Expected a method for a 'endmethod' in around segment {SEGMENT}`
+
 ### Error IDs
 
 <details>
@@ -996,72 +1022,417 @@ Errors are the way EZCode communicates that something wrong is with the code. If
 - [ex07](#ex07)
 - [ex08](#ex08)
 - [ex09](#ex09)
+- [ex10](#ex10)
+- [ex11](#ex11)
+- [ex12](#ex12)
+- [ex13](#ex13)
+- [ex14](#ex14)
+- [ex15](#ex15)
+- [ex16](#ex16)
+- [ex17](#ex17)
+- [ex18](#ex18)
+- [ex19](#ex19)
+- [ex20](#ex20)
+- [ex21](#ex21)
+- [ex22](#ex22)
+- [ex23](#ex23)
+- [ex24](#ex24)
+- [ex25](#ex25)
+- [ex26](#ex26)
+- [ex27](#ex27)
+- [ex28](#ex28)
+- [ex29](#ex29)
+- [ex30](#ex30)
+- [ex31](#ex31)
+- [ex32](#ex32)
+- [ex33](#ex33)
+- [ex34](#ex34)
+- [ex35](#ex35)
+- [ex36](#ex36)
+- [ex37](#ex37)
+- [ex38](#ex38)
+- [ex39](#ex39)
+- [ex40](#ex40)
+- [ex41](#ex41)
+- [ex42](#ex42)
+- [ex43](#ex43)
+- [ex44](#ex44)
+- [ex45](#ex45)
+- [ex46](#ex46)
+- [ex47](#ex47)
 </details>
 
-#### ex00
+#### **ex00**
 
 An unknown error occured.
 ```csharp
-$"An error occured in {SegmentSeperator} {codeLine}"
+$"An error occured"
 ```
 
-#### ex01
+#### **ex01**
 
 An error occured with a keyword. Very broad and not specific.
 ```csharp
-$"An error occured with '{keyword}' in {SegmentSeperator} {codeLine}"
+$"An error occured with '{keyword}'"
 ```
 
-#### ex02
+#### **ex02**
 
 Naming Violation with control, variable, list, or group.
 ```csharp
-$"Naming violation in {SegmentSeperator} {codeLine}. '{name}' can not be used as a name"
+$"Naming violation, '{name}' can not be used as a name"
 ```
 
-#### ex03
+#### **ex03**
 
 Could not find control by that name. 
 ```csharp
-$"Could not find a Control named '{name}' in {SegmentSeperator} {codeLine}"
+$"Could not find a Control named '{name}'"
 ```
-#### ex04
+#### **ex04**
 
 Could not find a Variable or Sound Player ny that name.
 ```csharp
-$"Could not find a Variable or Sound Player named '{name}' in {SegmentSeperator} {codeLine}"
+$"Could not find a Variable or Sound Player named '{name}'"
 ```
-#### ex05
+#### **ex05**
 
 Could not find a Group by that name.
 ```csharp
-$"Could not find a Group named '{name}' in {SegmentSeperator} {codeLine}"
+$"Could not find a Group named '{name}'"
 ```
 
-#### ex06
+#### **ex06**
 
 Could not find a Window by that name.
 ```csharp
-$"Could not find a Window named '{name}' in {SegmentSeperator} {codeLine}"
+$"Could not find a Window named '{name}'"
 ```
 
-#### ex07
+#### **ex07**
 
 Naming violation. There is already a variable, control, list, or group named that.
 ```csharp
-$"Naming violation in {SegmentSeperator} {codeLine}. There is already a '{keyword}' named '{name}'"
+$"Naming violation, there is already a '{keyword}' named '{name}'"
 ```
 
-#### ex08
+#### **ex08**
 
 Unable to solve the equation.
 ```csharp
-$"Unable to solve the equation in {SegmentSeperator} {codeLine}"
+$"Unable to solve the equation"
 ```
 
-#### ex09
+#### **ex09**
 
 Cannot name that variable, list, control, or group to that because there is already a method named that.
 ```csharp
-$"Can not name '{keyowrd}' as '{name}' because there is a method already named '{name}' in {SegmentSeperator} {codeLine}"
+$"Can not name '{keyowrd}' as '{name}' because there is a method already named '{name}'"
+```
+
+#### **ex10**
+
+If `if` or `else` does not have a `:` after it (see [if](#if) or [else](#else)).
+```csharp
+$"Expected ':' for '{keyword}'"
+```
+
+#### **ex11**
+
+If `if` can only have one `:` in the segment (see [if](#if)).
+```csharp
+$"Expected only one ':' for '{keyword}'"
+```
+
+#### **ex12**
+
+Expected control after [`instance`](#instance)
+```csharp
+$"Expected 'textbox', 'label', 'button', or 'shape' after {keyword}"
+```
+
+#### **ex13**
+
+Expected the correct declaration after [`global`](#global)
+```csharp
+$"Expected 'var', 'list', 'group', 'instance, 'textbox', 'label', 'button', or 'shape' after {keyword}"
+```
+
+#### **ex14**
+
+Could not find the inputted file. 
+```csharp
+$"The file, '{file}' does not exist"
+```
+
+#### **ex15**
+
+Expected the correct word for syntax.
+```csharp
+$"Expected {words}"
+```
+```csharp
+$"Expected {words} for {keyword}"
+```
+
+#### **ex16**
+
+Expected the correct word after the [special keyword](#special-keywords)
+```csharp
+$"Expected '{word}' keyword after '#{keyword}'"
+```
+
+#### **ex17**
+
+Error from [EZText](eztext-docs). 
+
+#### **ex18**
+
+Error when making a control equal to another control, for example, `shp1 = shp2`. 
+```csharp
+$"An error occured when setting '{control.Name}' to '{SettingControl}'"
+```
+
+#### **ex19**
+
+Error setting parameter when calling methods.
+```csharp
+$"Error setting the parameters for '{method.Name}'"
+```
+
+#### **ex20**
+
+Expected the [output characters](#output-characters) after calling the method.
+```csharp
+$"Expected ':' or '=>' to set parameters for '{method.Name}'"
+```
+
+#### **ex21**
+
+Could not find a keyword, variable, control, list, or group by that name. 
+```csharp
+$"Could not find a keyword, variable, control, list, or group named '{keyword}'"
+```
+
+#### **ex22**
+
+Error solving [math](#math) value. For example, `math sqr(0)`.
+```csharp
+$"Error solving '{value}' with the value '{eq}' with '{keyword}'"
+```
+```csharp
+$"Error solving '{value}' with the values '{eq}'. Try removing spaces between values, '{SYNTAX}'. This is with '{keyword}'"
+```
+
+#### **ex23**
+
+Error solving [math](#math) value because there was not the right amount of values inputted.
+```csharp
+$"Expected {MANY} parts for {FUNCTION} function with '{keyword}'. Correct Syntax, '{SYNTAX}'"
+```
+
+#### **ex24**
+
+Expected value to be in between 0 and 1.
+```csharp
+$"Expected {PROPERTY} value to be withen 0 and 1"
+```
+
+#### **ex25**
+
+Error setting icon or image to control or window.
+```csharp
+$"An error occured setting the icon to '{name}'"
+```
+
+#### **ex26**
+
+Errors with setting font to control or window. \
+Not a valid font name,
+```csharp
+$"'{fontname}' is not a valid font. Try 'Arial' or go to https://learn.mcrosoft.com for more information about supported WinForms fonts. Exception for '{name}'"
+```
+Not a valid font size,
+```csharp
+$"Expected a number greater greater than zero for font size value"
+```
+Not a valid font style
+```csharp
+$"'{fontstyle}' is not a valid font style. Valid styles are: Regular, Bold, Italic, Underline, Strikeout.. Exception for '{name}'"
+```
+
+#### **ex27**
+
+Requires a set or minumum amount of values withen `[]` for property.
+```csharp
+$"Requires 3 values for {PROPERTY}"
+```
+```csharp
+$"A minumum of 3 points required for the {TYPE} '{name}'"
+```
+
+#### **ex28**
+
+Requires value to be incased in `[]`. For example, `bg:[0;0;0]`
+```csharp
+$"Expected '[' and ']' for {PROPERTY} value"
+```
+
+#### **ex29**
+
+the inputted property name is not a valid property.
+```csharp
+$"'{property}' is not a correct property for '{name}'"
+```
+
+#### **ex30**
+
+Needs `:` to initialize value/s to set.
+```csharp
+$"Expected ':' to initialize values to the {TYPE}"
+```
+
+#### **ex31**
+
+If there is no closing bracket `}` after openning bracket `{` for [loop](#loop), [if](#if), or [else](#else)
+```csharp
+$"Expected closing bracket for '{keyword}'"
+```
+
+##### **ex32**
+
+Missing value/s to set type.
+```csharp
+$"Missing values to set to the {TYPE}"
+```
+```csharp
+$"Expected values to set the {TYPE}"
+```
+
+##### **ex33**
+
+Expected a type of [variable](#variable)
+```csharp
+$"Expected a list variable"
+```
+```csharp
+$"Expected a number Variable"
+```
+```csharp
+$"Expected a boolean Variable"
+```
+
+##### **ex34**
+
+Missing a value or index to remove from [list](#list) or [group](#group)
+```csharp
+$"Expected an index or a value to remove from the list"
+```
+```csharp
+$"Expected an index or a value to remove from the group"
+```
+
+##### **ex35**
+
+Error splitting values to [list](#list).
+```csharp
+$"Error splitting values to list"
+```
+
+##### **ex36**
+
+An error setting the variable to the correct value.
+```csharp
+$"There was an error setting the variable to the correct value"
+```
+```csharp
+$"There was an Error with changing '{var.Name}'"
+```
+
+##### **ex37**
+
+There was an error with [`?()?`](#question-mark-syntax)
+```csharp
+$"There was an error with ?( boolean )?"
+```
+
+##### **ex38**
+
+Expected variable name after [output character](#output-characters)
+```csharp
+$"Expected new variable name after '=>' for '{keyword}'"
+```
+```csharp
+$"Expected new variable name after ':' for '{keyword}'"
+```
+
+##### **ex39**
+
+The minumum value can not be greater than the maximum value for [system:random](#system-and-references)
+```csharp
+$"Minumum can not be greater or equal to the max in 'system:random'"
+```
+
+#### **ex40**
+
+Only certain control/s has the property
+```csharp
+$"Only {CONTROLS} have '{PropertyName}' property"
+```
+
+#### **ex41**
+
+Expected a value to check if it contains, [`listName:contains:value`](#system-references)
+```csharp
+$"Only {CONTROLS} have '{PropertyName}' property"
+```
+
+#### **ex42**
+
+Expected a the correct control type.
+```csharp
+$"Expected '{controlType}'"
+```
+```csharp
+$"Expected '{controlType}' for '{control.Name}'"
+```
+
+#### **ex43**
+
+A control aready has the ID inputted
+```csharp
+$"A control already has the id: '{id}'. For control '{control.Name}'"
+```
+
+#### **ex44**
+
+The [instance](#instance) keyword needs to have `name:`[ property](#properties).
+```csharp
+$"Control instance created has no name. Please add the name property, `name:`, to the control"
+```
+
+#### **ex45**
+
+Error with setting [points](#properties) for shape.\
+Expected 2 values for point (x and y).
+```csharp
+$"Expected 2 values for a single point in points value"
+```
+Expected parenthesis to hold point in.
+```csharp
+$"Expected '(' and ')' for points value"
+```
+
+#### **ex46**
+
+Expected `)` to end the equation.
+```csharp
+$"Syntax error. Expected ')' to end equation."
+```
+
+#### **ex47**
+
+An error while finding the methods.
+```csharp
+$"An error occured while finding and setting methods. C# ERROR MESSAGE:'{ex.Message}'"
 ```
