@@ -46,7 +46,7 @@
 - [Print](#print)
 - [Shape](#shape)
 - [Sound](#sound)
-- [Stop](#shape)
+- [Stop](#stop)
 - [Textbox](#textbox)
 - [Variable](#variable)
 - [Window](#window)
