@@ -852,7 +852,7 @@ Here is a tree graph made from all of the system values. Use the path as referen
       - `second`: `00` Gets the current second.
       - `milisecond`: `000` Gets the current milisecond
       - `nownormal`: `MM/DD/YYYY HH:MM AM/PM` Gets date and time (not seconds).
-      - `now24`: `MM/DD/YYYY HH:MM:SS AM/PM` Gets date and time with 24 hours system.
+      - `now24`: `MM/DD/YYYY HH:MM:SS` Gets date and time with 24 hours system.
       - `date`: `MM/DD/YYYY` Gets the current date.
       - `datedash`: `MM-DD-YYYY` Gets the current day.
       - `month`: `MMMM` Gets the current month (name).
