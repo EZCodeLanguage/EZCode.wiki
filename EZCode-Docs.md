@@ -756,7 +756,7 @@ Here is the list of special characters.
         Hello
         World!
         ```
-- `\_`: Value of space 1' '
+- `\_`: Value of space ' '
   - `file write Hello\_World C:\path.txt`: This writes `Hello World` to a file.
 - `~\` or `~/`: Uses local path
   - `file play ~\file.ezcode`: This is used for local paths for the current file being played.
