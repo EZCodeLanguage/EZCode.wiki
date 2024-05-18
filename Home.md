@@ -29,4 +29,3 @@ You can find EZCode at [The Official EZCode Website](https://ez-code.web.app). Y
 ---
 
 Thank you for choosing EZCode! We hope this wiki helps you become proficient in EZCode programming. If you have any questions or need further assistance, don't hesitate to ask in the [discussion board](https://github.com/JBrosDevelopment/EZCode/discussions). Also join our [Discord Server](https://discord.gg/DpBrp6Zy)
-__
