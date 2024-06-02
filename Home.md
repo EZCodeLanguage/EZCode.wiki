@@ -1,3 +1,5 @@
+# FOR EZCODE V2.0.0 -- OUTDATED NOW
+
 ![Main Image](https://github.com/JBrosDevelopment/EZCode/blob/master/docs/Images/EZCode_Wide_Logo.png)
 
 # Welcome to the EZCode Wiki
